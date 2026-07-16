@@ -1,0 +1,8002 @@
+[
+    {
+        "cliente": "Cliente_1",
+        "idade": 56,
+        "veiculo": 148778,
+        "sinistros": 4,
+        "tempo_habilitacao": 17,
+        "premio": 6315.56
+    },
+    {
+        "cliente": "Cliente_2",
+        "idade": 69,
+        "veiculo": 82292,
+        "sinistros": 1,
+        "tempo_habilitacao": 33,
+        "premio": 3680.84
+    },
+    {
+        "cliente": "Cliente_3",
+        "idade": 46,
+        "veiculo": 155230,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 4794.6
+    },
+    {
+        "cliente": "Cliente_4",
+        "idade": 32,
+        "veiculo": 213752,
+        "sinistros": 1,
+        "tempo_habilitacao": 29,
+        "premio": 5755.04
+    },
+    {
+        "cliente": "Cliente_5",
+        "idade": 60,
+        "veiculo": 289114,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 7682.28
+    },
+    {
+        "cliente": "Cliente_6",
+        "idade": 25,
+        "veiculo": 171456,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 4804.12
+    },
+    {
+        "cliente": "Cliente_7",
+        "idade": 78,
+        "veiculo": 125570,
+        "sinistros": 0,
+        "tempo_habilitacao": 40,
+        "premio": 4181.4
+    },
+    {
+        "cliente": "Cliente_8",
+        "idade": 38,
+        "veiculo": 290846,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 7386.92
+    },
+    {
+        "cliente": "Cliente_9",
+        "idade": 56,
+        "veiculo": 20404,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 1748.08
+    },
+    {
+        "cliente": "Cliente_10",
+        "idade": 75,
+        "veiculo": 198998,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 6604.96
+    },
+    {
+        "cliente": "Cliente_11",
+        "idade": 36,
+        "veiculo": 294907,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 7438.14
+    },
+    {
+        "cliente": "Cliente_12",
+        "idade": 40,
+        "veiculo": 169456,
+        "sinistros": 2,
+        "tempo_habilitacao": 37,
+        "premio": 5489.12
+    },
+    {
+        "cliente": "Cliente_13",
+        "idade": 28,
+        "veiculo": 211172,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 5143.44
+    },
+    {
+        "cliente": "Cliente_14",
+        "idade": 28,
+        "veiculo": 160932,
+        "sinistros": 1,
+        "tempo_habilitacao": 8,
+        "premio": 4638.64
+    },
+    {
+        "cliente": "Cliente_15",
+        "idade": 41,
+        "veiculo": 255365,
+        "sinistros": 1,
+        "tempo_habilitacao": 41,
+        "premio": 6722.3
+    },
+    {
+        "cliente": "Cliente_16",
+        "idade": 70,
+        "veiculo": 70612,
+        "sinistros": 2,
+        "tempo_habilitacao": 49,
+        "premio": 3962.24
+    },
+    {
+        "cliente": "Cliente_17",
+        "idade": 53,
+        "veiculo": 220244,
+        "sinistros": 3,
+        "tempo_habilitacao": 35,
+        "premio": 7199.88
+    },
+    {
+        "cliente": "Cliente_18",
+        "idade": 57,
+        "veiculo": 293060,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 7216.2
+    },
+    {
+        "cliente": "Cliente_19",
+        "idade": 41,
+        "veiculo": 24809,
+        "sinistros": 0,
+        "tempo_habilitacao": 24,
+        "premio": 1611.18
+    },
+    {
+        "cliente": "Cliente_20",
+        "idade": 20,
+        "veiculo": 183273,
+        "sinistros": 2,
+        "tempo_habilitacao": 49,
+        "premio": 5465.46
+    },
+    {
+        "cliente": "Cliente_21",
+        "idade": 39,
+        "veiculo": 204402,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 5673.04
+    },
+    {
+        "cliente": "Cliente_22",
+        "idade": 70,
+        "veiculo": 164528,
+        "sinistros": 2,
+        "tempo_habilitacao": 2,
+        "premio": 5840.56
+    },
+    {
+        "cliente": "Cliente_23",
+        "idade": 19,
+        "veiculo": 58765,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 2460.3
+    },
+    {
+        "cliente": "Cliente_24",
+        "idade": 41,
+        "veiculo": 41949,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 1953.98
+    },
+    {
+        "cliente": "Cliente_25",
+        "idade": 61,
+        "veiculo": 221152,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 6338.04
+    },
+    {
+        "cliente": "Cliente_26",
+        "idade": 47,
+        "veiculo": 196615,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 5637.3
+    },
+    {
+        "cliente": "Cliente_27",
+        "idade": 55,
+        "veiculo": 112193,
+        "sinistros": 2,
+        "tempo_habilitacao": 17,
+        "premio": 4568.86
+    },
+    {
+        "cliente": "Cliente_28",
+        "idade": 19,
+        "veiculo": 56187,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 2408.74
+    },
+    {
+        "cliente": "Cliente_29",
+        "idade": 77,
+        "veiculo": 158311,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 4821.22
+    },
+    {
+        "cliente": "Cliente_30",
+        "idade": 38,
+        "veiculo": 296633,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 7502.66
+    },
+    {
+        "cliente": "Cliente_31",
+        "idade": 50,
+        "veiculo": 209089,
+        "sinistros": 2,
+        "tempo_habilitacao": 28,
+        "premio": 6431.78
+    },
+    {
+        "cliente": "Cliente_32",
+        "idade": 29,
+        "veiculo": 81877,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 3072.54
+    },
+    {
+        "cliente": "Cliente_33",
+        "idade": 75,
+        "veiculo": 114074,
+        "sinistros": 3,
+        "tempo_habilitacao": 38,
+        "premio": 5406.48
+    },
+    {
+        "cliente": "Cliente_34",
+        "idade": 39,
+        "veiculo": 183121,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 4747.42
+    },
+    {
+        "cliente": "Cliente_35",
+        "idade": 78,
+        "veiculo": 57131,
+        "sinistros": 3,
+        "tempo_habilitacao": 4,
+        "premio": 4312.62
+    },
+    {
+        "cliente": "Cliente_36",
+        "idade": 61,
+        "veiculo": 135765,
+        "sinistros": 1,
+        "tempo_habilitacao": 22,
+        "premio": 4630.3
+    },
+    {
+        "cliente": "Cliente_37",
+        "idade": 42,
+        "veiculo": 126884,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 3667.68
+    },
+    {
+        "cliente": "Cliente_38",
+        "idade": 66,
+        "veiculo": 145917,
+        "sinistros": 1,
+        "tempo_habilitacao": 49,
+        "premio": 4908.34
+    },
+    {
+        "cliente": "Cliente_39",
+        "idade": 44,
+        "veiculo": 193880,
+        "sinistros": 2,
+        "tempo_habilitacao": 43,
+        "premio": 6037.6
+    },
+    {
+        "cliente": "Cliente_40",
+        "idade": 76,
+        "veiculo": 35254,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 2345.08
+    },
+    {
+        "cliente": "Cliente_41",
+        "idade": 59,
+        "veiculo": 64238,
+        "sinistros": 1,
+        "tempo_habilitacao": 13,
+        "premio": 3169.76
+    },
+    {
+        "cliente": "Cliente_42",
+        "idade": 45,
+        "veiculo": 21252,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 2600.04
+    },
+    {
+        "cliente": "Cliente_43",
+        "idade": 77,
+        "veiculo": 101317,
+        "sinistros": 0,
+        "tempo_habilitacao": 17,
+        "premio": 3681.34
+    },
+    {
+        "cliente": "Cliente_44",
+        "idade": 33,
+        "veiculo": 98587,
+        "sinistros": 1,
+        "tempo_habilitacao": 41,
+        "premio": 3466.74
+    },
+    {
+        "cliente": "Cliente_45",
+        "idade": 32,
+        "veiculo": 26949,
+        "sinistros": 1,
+        "tempo_habilitacao": 36,
+        "premio": 2018.98
+    },
+    {
+        "cliente": "Cliente_46",
+        "idade": 79,
+        "veiculo": 258897,
+        "sinistros": 2,
+        "tempo_habilitacao": 46,
+        "premio": 7862.94
+    },
+    {
+        "cliente": "Cliente_47",
+        "idade": 79,
+        "veiculo": 224625,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 6177.5
+    },
+    {
+        "cliente": "Cliente_48",
+        "idade": 64,
+        "veiculo": 158013,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 4620.26
+    },
+    {
+        "cliente": "Cliente_49",
+        "idade": 79,
+        "veiculo": 45934,
+        "sinistros": 2,
+        "tempo_habilitacao": 46,
+        "premio": 3603.68
+    },
+    {
+        "cliente": "Cliente_50",
+        "idade": 68,
+        "veiculo": 276434,
+        "sinistros": 0,
+        "tempo_habilitacao": 40,
+        "premio": 7048.68
+    },
+    {
+        "cliente": "Cliente_51",
+        "idade": 61,
+        "veiculo": 270875,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 7332.5
+    },
+    {
+        "cliente": "Cliente_52",
+        "idade": 72,
+        "veiculo": 90390,
+        "sinistros": 2,
+        "tempo_habilitacao": 1,
+        "premio": 4387.8
+    },
+    {
+        "cliente": "Cliente_53",
+        "idade": 69,
+        "veiculo": 203401,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 6103.02
+    },
+    {
+        "cliente": "Cliente_54",
+        "idade": 74,
+        "veiculo": 273490,
+        "sinistros": 2,
+        "tempo_habilitacao": 18,
+        "premio": 8079.8
+    },
+    {
+        "cliente": "Cliente_55",
+        "idade": 20,
+        "veiculo": 63088,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 2561.76
+    },
+    {
+        "cliente": "Cliente_56",
+        "idade": 54,
+        "veiculo": 267940,
+        "sinistros": 0,
+        "tempo_habilitacao": 40,
+        "premio": 6668.8
+    },
+    {
+        "cliente": "Cliente_57",
+        "idade": 68,
+        "veiculo": 236464,
+        "sinistros": 2,
+        "tempo_habilitacao": 33,
+        "premio": 7249.28
+    },
+    {
+        "cliente": "Cliente_58",
+        "idade": 24,
+        "veiculo": 238441,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 5628.82
+    },
+    {
+        "cliente": "Cliente_59",
+        "idade": 38,
+        "veiculo": 145911,
+        "sinistros": 0,
+        "tempo_habilitacao": 8,
+        "premio": 3988.22
+    },
+    {
+        "cliente": "Cliente_60",
+        "idade": 26,
+        "veiculo": 243777,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 6265.54
+    },
+    {
+        "cliente": "Cliente_61",
+        "idade": 56,
+        "veiculo": 296532,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 7770.64
+    },
+    {
+        "cliente": "Cliente_62",
+        "idade": 35,
+        "veiculo": 25569,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 2036.38
+    },
+    {
+        "cliente": "Cliente_63",
+        "idade": 21,
+        "veiculo": 89836,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 3111.72
+    },
+    {
+        "cliente": "Cliente_64",
+        "idade": 42,
+        "veiculo": 124573,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 4121.46
+    },
+    {
+        "cliente": "Cliente_65",
+        "idade": 77,
+        "veiculo": 278090,
+        "sinistros": 3,
+        "tempo_habilitacao": 27,
+        "premio": 8716.8
+    },
+    {
+        "cliente": "Cliente_66",
+        "idade": 31,
+        "veiculo": 163087,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 4726.74
+    },
+    {
+        "cliente": "Cliente_67",
+        "idade": 67,
+        "veiculo": 65002,
+        "sinistros": 3,
+        "tempo_habilitacao": 47,
+        "premio": 4305.04
+    },
+    {
+        "cliente": "Cliente_68",
+        "idade": 75,
+        "veiculo": 267666,
+        "sinistros": 2,
+        "tempo_habilitacao": 16,
+        "premio": 7978.32
+    },
+    {
+        "cliente": "Cliente_69",
+        "idade": 26,
+        "veiculo": 157326,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 5036.52
+    },
+    {
+        "cliente": "Cliente_70",
+        "idade": 43,
+        "veiculo": 175286,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 5150.72
+    },
+    {
+        "cliente": "Cliente_71",
+        "idade": 70,
+        "veiculo": 231791,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 6685.82
+    },
+    {
+        "cliente": "Cliente_72",
+        "idade": 19,
+        "veiculo": 222846,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 6241.92
+    },
+    {
+        "cliente": "Cliente_73",
+        "idade": 37,
+        "veiculo": 157162,
+        "sinistros": 3,
+        "tempo_habilitacao": 45,
+        "premio": 5698.24
+    },
+    {
+        "cliente": "Cliente_74",
+        "idade": 45,
+        "veiculo": 162709,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 4929.18
+    },
+    {
+        "cliente": "Cliente_75",
+        "idade": 64,
+        "veiculo": 173487,
+        "sinistros": 4,
+        "tempo_habilitacao": 34,
+        "premio": 6929.74
+    },
+    {
+        "cliente": "Cliente_76",
+        "idade": 77,
+        "veiculo": 44071,
+        "sinistros": 1,
+        "tempo_habilitacao": 3,
+        "premio": 3036.42
+    },
+    {
+        "cliente": "Cliente_77",
+        "idade": 24,
+        "veiculo": 78243,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 2924.86
+    },
+    {
+        "cliente": "Cliente_78",
+        "idade": 61,
+        "veiculo": 192312,
+        "sinistros": 3,
+        "tempo_habilitacao": 42,
+        "premio": 6761.24
+    },
+    {
+        "cliente": "Cliente_79",
+        "idade": 78,
+        "veiculo": 277218,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 7714.36
+    },
+    {
+        "cliente": "Cliente_80",
+        "idade": 25,
+        "veiculo": 234879,
+        "sinistros": 1,
+        "tempo_habilitacao": 26,
+        "premio": 6072.58
+    },
+    {
+        "cliente": "Cliente_81",
+        "idade": 64,
+        "veiculo": 48732,
+        "sinistros": 2,
+        "tempo_habilitacao": 20,
+        "premio": 3434.64
+    },
+    {
+        "cliente": "Cliente_82",
+        "idade": 52,
+        "veiculo": 141465,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 4609.3
+    },
+    {
+        "cliente": "Cliente_83",
+        "idade": 31,
+        "veiculo": 77108,
+        "sinistros": 2,
+        "tempo_habilitacao": 10,
+        "premio": 3507.16
+    },
+    {
+        "cliente": "Cliente_84",
+        "idade": 34,
+        "veiculo": 131195,
+        "sinistros": 3,
+        "tempo_habilitacao": 19,
+        "premio": 5133.9
+    },
+    {
+        "cliente": "Cliente_85",
+        "idade": 53,
+        "veiculo": 56668,
+        "sinistros": 1,
+        "tempo_habilitacao": 3,
+        "premio": 2928.36
+    },
+    {
+        "cliente": "Cliente_86",
+        "idade": 67,
+        "veiculo": 59749,
+        "sinistros": 2,
+        "tempo_habilitacao": 24,
+        "premio": 3699.98
+    },
+    {
+        "cliente": "Cliente_87",
+        "idade": 57,
+        "veiculo": 150560,
+        "sinistros": 3,
+        "tempo_habilitacao": 5,
+        "premio": 5866.2
+    },
+    {
+        "cliente": "Cliente_88",
+        "idade": 21,
+        "veiculo": 167979,
+        "sinistros": 0,
+        "tempo_habilitacao": 3,
+        "premio": 4174.58
+    },
+    {
+        "cliente": "Cliente_89",
+        "idade": 19,
+        "veiculo": 169849,
+        "sinistros": 1,
+        "tempo_habilitacao": 27,
+        "premio": 4681.98
+    },
+    {
+        "cliente": "Cliente_90",
+        "idade": 79,
+        "veiculo": 244301,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 7071.02
+    },
+    {
+        "cliente": "Cliente_91",
+        "idade": 23,
+        "veiculo": 71745,
+        "sinistros": 3,
+        "tempo_habilitacao": 49,
+        "premio": 3779.9
+    },
+    {
+        "cliente": "Cliente_92",
+        "idade": 71,
+        "veiculo": 111865,
+        "sinistros": 3,
+        "tempo_habilitacao": 15,
+        "premio": 5302.3
+    },
+    {
+        "cliente": "Cliente_93",
+        "idade": 59,
+        "veiculo": 232890,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 6542.8
+    },
+    {
+        "cliente": "Cliente_94",
+        "idade": 21,
+        "veiculo": 43624,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 2187.48
+    },
+    {
+        "cliente": "Cliente_95",
+        "idade": 71,
+        "veiculo": 43321,
+        "sinistros": 0,
+        "tempo_habilitacao": 41,
+        "premio": 2431.42
+    },
+    {
+        "cliente": "Cliente_96",
+        "idade": 46,
+        "veiculo": 194293,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 5575.86
+    },
+    {
+        "cliente": "Cliente_97",
+        "idade": 35,
+        "veiculo": 279127,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 6607.54
+    },
+    {
+        "cliente": "Cliente_98",
+        "idade": 43,
+        "veiculo": 206717,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 5279.34
+    },
+    {
+        "cliente": "Cliente_99",
+        "idade": 61,
+        "veiculo": 203868,
+        "sinistros": 3,
+        "tempo_habilitacao": 34,
+        "premio": 6992.36
+    },
+    {
+        "cliente": "Cliente_100",
+        "idade": 51,
+        "veiculo": 155504,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 4875.08
+    },
+    {
+        "cliente": "Cliente_101",
+        "idade": 27,
+        "veiculo": 115257,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 3710.14
+    },
+    {
+        "cliente": "Cliente_102",
+        "idade": 79,
+        "veiculo": 84291,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 3870.82
+    },
+    {
+        "cliente": "Cliente_103",
+        "idade": 53,
+        "veiculo": 230176,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 6898.52
+    },
+    {
+        "cliente": "Cliente_104",
+        "idade": 31,
+        "veiculo": 210471,
+        "sinistros": 0,
+        "tempo_habilitacao": 23,
+        "premio": 5174.42
+    },
+    {
+        "cliente": "Cliente_105",
+        "idade": 48,
+        "veiculo": 238803,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 6996.06
+    },
+    {
+        "cliente": "Cliente_106",
+        "idade": 65,
+        "veiculo": 131317,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 4601.34
+    },
+    {
+        "cliente": "Cliente_107",
+        "idade": 32,
+        "veiculo": 159789,
+        "sinistros": 2,
+        "tempo_habilitacao": 48,
+        "premio": 5175.78
+    },
+    {
+        "cliente": "Cliente_108",
+        "idade": 25,
+        "veiculo": 93686,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 2748.72
+    },
+    {
+        "cliente": "Cliente_109",
+        "idade": 31,
+        "veiculo": 87661,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 2718.22
+    },
+    {
+        "cliente": "Cliente_110",
+        "idade": 40,
+        "veiculo": 64247,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 2884.94
+    },
+    {
+        "cliente": "Cliente_111",
+        "idade": 77,
+        "veiculo": 265121,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 7457.42
+    },
+    {
+        "cliente": "Cliente_112",
+        "idade": 74,
+        "veiculo": 167820,
+        "sinistros": 3,
+        "tempo_habilitacao": 30,
+        "premio": 6466.4
+    },
+    {
+        "cliente": "Cliente_113",
+        "idade": 79,
+        "veiculo": 286765,
+        "sinistros": 1,
+        "tempo_habilitacao": 3,
+        "premio": 7920.3
+    },
+    {
+        "cliente": "Cliente_114",
+        "idade": 57,
+        "veiculo": 166106,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 5177.12
+    },
+    {
+        "cliente": "Cliente_115",
+        "idade": 38,
+        "veiculo": 278930,
+        "sinistros": 0,
+        "tempo_habilitacao": 25,
+        "premio": 6648.6
+    },
+    {
+        "cliente": "Cliente_116",
+        "idade": 33,
+        "veiculo": 156194,
+        "sinistros": 2,
+        "tempo_habilitacao": 20,
+        "premio": 5118.88
+    },
+    {
+        "cliente": "Cliente_117",
+        "idade": 62,
+        "veiculo": 58638,
+        "sinistros": 1,
+        "tempo_habilitacao": 49,
+        "premio": 3102.76
+    },
+    {
+        "cliente": "Cliente_118",
+        "idade": 35,
+        "veiculo": 138033,
+        "sinistros": 3,
+        "tempo_habilitacao": 22,
+        "premio": 5285.66
+    },
+    {
+        "cliente": "Cliente_119",
+        "idade": 64,
+        "veiculo": 125977,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 4479.54
+    },
+    {
+        "cliente": "Cliente_120",
+        "idade": 70,
+        "veiculo": 108869,
+        "sinistros": 0,
+        "tempo_habilitacao": 33,
+        "premio": 3727.38
+    },
+    {
+        "cliente": "Cliente_121",
+        "idade": 41,
+        "veiculo": 125186,
+        "sinistros": 0,
+        "tempo_habilitacao": 38,
+        "premio": 3618.72
+    },
+    {
+        "cliente": "Cliente_122",
+        "idade": 43,
+        "veiculo": 186926,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 5383.52
+    },
+    {
+        "cliente": "Cliente_123",
+        "idade": 42,
+        "veiculo": 66271,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 2955.42
+    },
+    {
+        "cliente": "Cliente_124",
+        "idade": 77,
+        "veiculo": 161339,
+        "sinistros": 0,
+        "tempo_habilitacao": 15,
+        "premio": 4881.78
+    },
+    {
+        "cliente": "Cliente_125",
+        "idade": 77,
+        "veiculo": 241897,
+        "sinistros": 0,
+        "tempo_habilitacao": 46,
+        "premio": 6492.94
+    },
+    {
+        "cliente": "Cliente_126",
+        "idade": 77,
+        "veiculo": 21062,
+        "sinistros": 4,
+        "tempo_habilitacao": 25,
+        "premio": 4076.24
+    },
+    {
+        "cliente": "Cliente_127",
+        "idade": 62,
+        "veiculo": 267736,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 7284.72
+    },
+    {
+        "cliente": "Cliente_128",
+        "idade": 58,
+        "veiculo": 70448,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 3278.96
+    },
+    {
+        "cliente": "Cliente_129",
+        "idade": 46,
+        "veiculo": 115462,
+        "sinistros": 1,
+        "tempo_habilitacao": 5,
+        "premio": 3999.24
+    },
+    {
+        "cliente": "Cliente_130",
+        "idade": 32,
+        "veiculo": 265885,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 6797.7
+    },
+    {
+        "cliente": "Cliente_131",
+        "idade": 62,
+        "veiculo": 67915,
+        "sinistros": 1,
+        "tempo_habilitacao": 49,
+        "premio": 3288.3
+    },
+    {
+        "cliente": "Cliente_132",
+        "idade": 18,
+        "veiculo": 286776,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 7005.52
+    },
+    {
+        "cliente": "Cliente_133",
+        "idade": 42,
+        "veiculo": 124592,
+        "sinistros": 4,
+        "tempo_habilitacao": 48,
+        "premio": 5621.84
+    },
+    {
+        "cliente": "Cliente_134",
+        "idade": 24,
+        "veiculo": 154668,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 4453.36
+    },
+    {
+        "cliente": "Cliente_135",
+        "idade": 26,
+        "veiculo": 128099,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 3451.98
+    },
+    {
+        "cliente": "Cliente_136",
+        "idade": 41,
+        "veiculo": 27561,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 2166.22
+    },
+    {
+        "cliente": "Cliente_137",
+        "idade": 18,
+        "veiculo": 102152,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 3813.04
+    },
+    {
+        "cliente": "Cliente_138",
+        "idade": 61,
+        "veiculo": 145036,
+        "sinistros": 3,
+        "tempo_habilitacao": 27,
+        "premio": 5815.72
+    },
+    {
+        "cliente": "Cliente_139",
+        "idade": 25,
+        "veiculo": 46734,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 1809.68
+    },
+    {
+        "cliente": "Cliente_140",
+        "idade": 41,
+        "veiculo": 46069,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 2536.38
+    },
+    {
+        "cliente": "Cliente_141",
+        "idade": 28,
+        "veiculo": 230977,
+        "sinistros": 2,
+        "tempo_habilitacao": 28,
+        "premio": 6539.54
+    },
+    {
+        "cliente": "Cliente_142",
+        "idade": 68,
+        "veiculo": 32910,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 2178.2
+    },
+    {
+        "cliente": "Cliente_143",
+        "idade": 34,
+        "veiculo": 101264,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 3035.28
+    },
+    {
+        "cliente": "Cliente_144",
+        "idade": 25,
+        "veiculo": 43275,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 2240.5
+    },
+    {
+        "cliente": "Cliente_145",
+        "idade": 52,
+        "veiculo": 92274,
+        "sinistros": 0,
+        "tempo_habilitacao": 23,
+        "premio": 3125.48
+    },
+    {
+        "cliente": "Cliente_146",
+        "idade": 52,
+        "veiculo": 211076,
+        "sinistros": 0,
+        "tempo_habilitacao": 3,
+        "premio": 5501.52
+    },
+    {
+        "cliente": "Cliente_147",
+        "idade": 50,
+        "veiculo": 214053,
+        "sinistros": 2,
+        "tempo_habilitacao": 40,
+        "premio": 6531.06
+    },
+    {
+        "cliente": "Cliente_148",
+        "idade": 76,
+        "veiculo": 205625,
+        "sinistros": 0,
+        "tempo_habilitacao": 10,
+        "premio": 5752.5
+    },
+    {
+        "cliente": "Cliente_149",
+        "idade": 22,
+        "veiculo": 68447,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 2698.94
+    },
+    {
+        "cliente": "Cliente_150",
+        "idade": 59,
+        "veiculo": 95703,
+        "sinistros": 1,
+        "tempo_habilitacao": 49,
+        "premio": 3799.06
+    },
+    {
+        "cliente": "Cliente_151",
+        "idade": 56,
+        "veiculo": 299404,
+        "sinistros": 0,
+        "tempo_habilitacao": 8,
+        "premio": 7328.08
+    },
+    {
+        "cliente": "Cliente_152",
+        "idade": 75,
+        "veiculo": 132581,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 4276.62
+    },
+    {
+        "cliente": "Cliente_153",
+        "idade": 58,
+        "veiculo": 285956,
+        "sinistros": 2,
+        "tempo_habilitacao": 5,
+        "premio": 8089.12
+    },
+    {
+        "cliente": "Cliente_154",
+        "idade": 45,
+        "veiculo": 209728,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 5369.56
+    },
+    {
+        "cliente": "Cliente_155",
+        "idade": 24,
+        "veiculo": 136421,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 3588.42
+    },
+    {
+        "cliente": "Cliente_156",
+        "idade": 26,
+        "veiculo": 21605,
+        "sinistros": 1,
+        "tempo_habilitacao": 45,
+        "premio": 1822.1
+    },
+    {
+        "cliente": "Cliente_157",
+        "idade": 25,
+        "veiculo": 92303,
+        "sinistros": 2,
+        "tempo_habilitacao": 38,
+        "premio": 3721.06
+    },
+    {
+        "cliente": "Cliente_158",
+        "idade": 29,
+        "veiculo": 178211,
+        "sinistros": 0,
+        "tempo_habilitacao": 29,
+        "premio": 4499.22
+    },
+    {
+        "cliente": "Cliente_159",
+        "idade": 51,
+        "veiculo": 207210,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 5409.2
+    },
+    {
+        "cliente": "Cliente_160",
+        "idade": 50,
+        "veiculo": 281949,
+        "sinistros": 3,
+        "tempo_habilitacao": 9,
+        "premio": 8388.98
+    },
+    {
+        "cliente": "Cliente_161",
+        "idade": 65,
+        "veiculo": 164990,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 4774.8
+    },
+    {
+        "cliente": "Cliente_162",
+        "idade": 72,
+        "veiculo": 178518,
+        "sinistros": 2,
+        "tempo_habilitacao": 2,
+        "premio": 6150.36
+    },
+    {
+        "cliente": "Cliente_163",
+        "idade": 40,
+        "veiculo": 144040,
+        "sinistros": 3,
+        "tempo_habilitacao": 1,
+        "premio": 5480.8
+    },
+    {
+        "cliente": "Cliente_164",
+        "idade": 79,
+        "veiculo": 164118,
+        "sinistros": 2,
+        "tempo_habilitacao": 40,
+        "premio": 5967.36
+    },
+    {
+        "cliente": "Cliente_165",
+        "idade": 41,
+        "veiculo": 251966,
+        "sinistros": 2,
+        "tempo_habilitacao": 30,
+        "premio": 7154.32
+    },
+    {
+        "cliente": "Cliente_166",
+        "idade": 54,
+        "veiculo": 286468,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 7539.36
+    },
+    {
+        "cliente": "Cliente_167",
+        "idade": 52,
+        "veiculo": 291255,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 7605.1
+    },
+    {
+        "cliente": "Cliente_168",
+        "idade": 61,
+        "veiculo": 36389,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 2642.78
+    },
+    {
+        "cliente": "Cliente_169",
+        "idade": 57,
+        "veiculo": 142177,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 4198.54
+    },
+    {
+        "cliente": "Cliente_170",
+        "idade": 39,
+        "veiculo": 179818,
+        "sinistros": 0,
+        "tempo_habilitacao": 39,
+        "premio": 4681.36
+    },
+    {
+        "cliente": "Cliente_171",
+        "idade": 44,
+        "veiculo": 142883,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 5017.66
+    },
+    {
+        "cliente": "Cliente_172",
+        "idade": 52,
+        "veiculo": 238958,
+        "sinistros": 4,
+        "tempo_habilitacao": 13,
+        "premio": 8059.16
+    },
+    {
+        "cliente": "Cliente_173",
+        "idade": 18,
+        "veiculo": 258213,
+        "sinistros": 2,
+        "tempo_habilitacao": 8,
+        "premio": 6934.26
+    },
+    {
+        "cliente": "Cliente_174",
+        "idade": 52,
+        "veiculo": 132221,
+        "sinistros": 3,
+        "tempo_habilitacao": 28,
+        "premio": 5424.42
+    },
+    {
+        "cliente": "Cliente_175",
+        "idade": 54,
+        "veiculo": 295378,
+        "sinistros": 3,
+        "tempo_habilitacao": 30,
+        "premio": 8717.56
+    },
+    {
+        "cliente": "Cliente_176",
+        "idade": 64,
+        "veiculo": 280669,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 7073.38
+    },
+    {
+        "cliente": "Cliente_177",
+        "idade": 31,
+        "veiculo": 254936,
+        "sinistros": 0,
+        "tempo_habilitacao": 39,
+        "premio": 6063.72
+    },
+    {
+        "cliente": "Cliente_178",
+        "idade": 20,
+        "veiculo": 20846,
+        "sinistros": 2,
+        "tempo_habilitacao": 31,
+        "premio": 2216.92
+    },
+    {
+        "cliente": "Cliente_179",
+        "idade": 18,
+        "veiculo": 30954,
+        "sinistros": 3,
+        "tempo_habilitacao": 21,
+        "premio": 2889.08
+    },
+    {
+        "cliente": "Cliente_180",
+        "idade": 22,
+        "veiculo": 264761,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 6625.22
+    },
+    {
+        "cliente": "Cliente_181",
+        "idade": 43,
+        "veiculo": 157541,
+        "sinistros": 0,
+        "tempo_habilitacao": 34,
+        "premio": 4295.82
+    },
+    {
+        "cliente": "Cliente_182",
+        "idade": 72,
+        "veiculo": 84323,
+        "sinistros": 3,
+        "tempo_habilitacao": 31,
+        "premio": 4766.46
+    },
+    {
+        "cliente": "Cliente_183",
+        "idade": 31,
+        "veiculo": 111922,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 3703.44
+    },
+    {
+        "cliente": "Cliente_184",
+        "idade": 56,
+        "veiculo": 209139,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 6022.78
+    },
+    {
+        "cliente": "Cliente_185",
+        "idade": 44,
+        "veiculo": 200448,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 5168.96
+    },
+    {
+        "cliente": "Cliente_186",
+        "idade": 26,
+        "veiculo": 196659,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 5823.18
+    },
+    {
+        "cliente": "Cliente_187",
+        "idade": 32,
+        "veiculo": 255659,
+        "sinistros": 2,
+        "tempo_habilitacao": 40,
+        "premio": 7093.18
+    },
+    {
+        "cliente": "Cliente_188",
+        "idade": 32,
+        "veiculo": 124537,
+        "sinistros": 2,
+        "tempo_habilitacao": 37,
+        "premio": 4470.74
+    },
+    {
+        "cliente": "Cliente_189",
+        "idade": 43,
+        "veiculo": 261983,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 6384.66
+    },
+    {
+        "cliente": "Cliente_190",
+        "idade": 59,
+        "veiculo": 62533,
+        "sinistros": 1,
+        "tempo_habilitacao": 1,
+        "premio": 3135.66
+    },
+    {
+        "cliente": "Cliente_191",
+        "idade": 77,
+        "veiculo": 283972,
+        "sinistros": 1,
+        "tempo_habilitacao": 1,
+        "premio": 7834.44
+    },
+    {
+        "cliente": "Cliente_192",
+        "idade": 30,
+        "veiculo": 21917,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 1888.34
+    },
+    {
+        "cliente": "Cliente_193",
+        "idade": 68,
+        "veiculo": 52254,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 3065.08
+    },
+    {
+        "cliente": "Cliente_194",
+        "idade": 49,
+        "veiculo": 281987,
+        "sinistros": 2,
+        "tempo_habilitacao": 21,
+        "premio": 7874.74
+    },
+    {
+        "cliente": "Cliente_195",
+        "idade": 56,
+        "veiculo": 67362,
+        "sinistros": 0,
+        "tempo_habilitacao": 15,
+        "premio": 2687.24
+    },
+    {
+        "cliente": "Cliente_196",
+        "idade": 66,
+        "veiculo": 262353,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 7237.06
+    },
+    {
+        "cliente": "Cliente_197",
+        "idade": 69,
+        "veiculo": 210455,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 6744.1
+    },
+    {
+        "cliente": "Cliente_198",
+        "idade": 78,
+        "veiculo": 85545,
+        "sinistros": 3,
+        "tempo_habilitacao": 38,
+        "premio": 4880.9
+    },
+    {
+        "cliente": "Cliente_199",
+        "idade": 49,
+        "veiculo": 102180,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 3778.6
+    },
+    {
+        "cliente": "Cliente_200",
+        "idade": 21,
+        "veiculo": 107958,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 2974.16
+    },
+    {
+        "cliente": "Cliente_201",
+        "idade": 47,
+        "veiculo": 25287,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 2210.74
+    },
+    {
+        "cliente": "Cliente_202",
+        "idade": 54,
+        "veiculo": 277665,
+        "sinistros": 1,
+        "tempo_habilitacao": 8,
+        "premio": 7363.3
+    },
+    {
+        "cliente": "Cliente_203",
+        "idade": 40,
+        "veiculo": 28512,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 2170.24
+    },
+    {
+        "cliente": "Cliente_204",
+        "idade": 56,
+        "veiculo": 152414,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 4888.28
+    },
+    {
+        "cliente": "Cliente_205",
+        "idade": 62,
+        "veiculo": 128872,
+        "sinistros": 2,
+        "tempo_habilitacao": 17,
+        "premio": 5007.44
+    },
+    {
+        "cliente": "Cliente_206",
+        "idade": 32,
+        "veiculo": 267754,
+        "sinistros": 3,
+        "tempo_habilitacao": 26,
+        "premio": 7835.08
+    },
+    {
+        "cliente": "Cliente_207",
+        "idade": 60,
+        "veiculo": 113070,
+        "sinistros": 2,
+        "tempo_habilitacao": 13,
+        "premio": 4661.4
+    },
+    {
+        "cliente": "Cliente_208",
+        "idade": 46,
+        "veiculo": 99767,
+        "sinistros": 0,
+        "tempo_habilitacao": 17,
+        "premio": 3185.34
+    },
+    {
+        "cliente": "Cliente_209",
+        "idade": 53,
+        "veiculo": 117829,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 4151.58
+    },
+    {
+        "cliente": "Cliente_210",
+        "idade": 30,
+        "veiculo": 62078,
+        "sinistros": 2,
+        "tempo_habilitacao": 17,
+        "premio": 3191.56
+    },
+    {
+        "cliente": "Cliente_211",
+        "idade": 49,
+        "veiculo": 103524,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 3805.48
+    },
+    {
+        "cliente": "Cliente_212",
+        "idade": 24,
+        "veiculo": 247645,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 6312.9
+    },
+    {
+        "cliente": "Cliente_213",
+        "idade": 76,
+        "veiculo": 32219,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 2284.38
+    },
+    {
+        "cliente": "Cliente_214",
+        "idade": 68,
+        "veiculo": 282379,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 7167.58
+    },
+    {
+        "cliente": "Cliente_215",
+        "idade": 39,
+        "veiculo": 147309,
+        "sinistros": 4,
+        "tempo_habilitacao": 35,
+        "premio": 6031.18
+    },
+    {
+        "cliente": "Cliente_216",
+        "idade": 45,
+        "veiculo": 159639,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 4867.78
+    },
+    {
+        "cliente": "Cliente_217",
+        "idade": 19,
+        "veiculo": 216513,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 5615.26
+    },
+    {
+        "cliente": "Cliente_218",
+        "idade": 59,
+        "veiculo": 268320,
+        "sinistros": 2,
+        "tempo_habilitacao": 47,
+        "premio": 7751.4
+    },
+    {
+        "cliente": "Cliente_219",
+        "idade": 62,
+        "veiculo": 156487,
+        "sinistros": 2,
+        "tempo_habilitacao": 8,
+        "premio": 5559.74
+    },
+    {
+        "cliente": "Cliente_220",
+        "idade": 79,
+        "veiculo": 187231,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 5929.62
+    },
+    {
+        "cliente": "Cliente_221",
+        "idade": 74,
+        "veiculo": 63925,
+        "sinistros": 0,
+        "tempo_habilitacao": 27,
+        "premio": 2888.5
+    },
+    {
+        "cliente": "Cliente_222",
+        "idade": 70,
+        "veiculo": 157023,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 4690.46
+    },
+    {
+        "cliente": "Cliente_223",
+        "idade": 23,
+        "veiculo": 107388,
+        "sinistros": 1,
+        "tempo_habilitacao": 49,
+        "premio": 3492.76
+    },
+    {
+        "cliente": "Cliente_224",
+        "idade": 45,
+        "veiculo": 28007,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 2235.14
+    },
+    {
+        "cliente": "Cliente_225",
+        "idade": 45,
+        "veiculo": 277802,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 7231.04
+    },
+    {
+        "cliente": "Cliente_226",
+        "idade": 61,
+        "veiculo": 78596,
+        "sinistros": 3,
+        "tempo_habilitacao": 6,
+        "premio": 4486.92
+    },
+    {
+        "cliente": "Cliente_227",
+        "idade": 61,
+        "veiculo": 275266,
+        "sinistros": 2,
+        "tempo_habilitacao": 5,
+        "premio": 7920.32
+    },
+    {
+        "cliente": "Cliente_228",
+        "idade": 37,
+        "veiculo": 35524,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 1765.48
+    },
+    {
+        "cliente": "Cliente_229",
+        "idade": 47,
+        "veiculo": 175002,
+        "sinistros": 0,
+        "tempo_habilitacao": 49,
+        "premio": 4705.04
+    },
+    {
+        "cliente": "Cliente_230",
+        "idade": 79,
+        "veiculo": 145501,
+        "sinistros": 2,
+        "tempo_habilitacao": 23,
+        "premio": 5595.02
+    },
+    {
+        "cliente": "Cliente_231",
+        "idade": 28,
+        "veiculo": 168056,
+        "sinistros": 2,
+        "tempo_habilitacao": 25,
+        "premio": 5281.12
+    },
+    {
+        "cliente": "Cliente_232",
+        "idade": 75,
+        "veiculo": 34060,
+        "sinistros": 1,
+        "tempo_habilitacao": 34,
+        "premio": 2806.2
+    },
+    {
+        "cliente": "Cliente_233",
+        "idade": 72,
+        "veiculo": 234057,
+        "sinistros": 3,
+        "tempo_habilitacao": 26,
+        "premio": 7761.14
+    },
+    {
+        "cliente": "Cliente_234",
+        "idade": 45,
+        "veiculo": 210279,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 5380.58
+    },
+    {
+        "cliente": "Cliente_235",
+        "idade": 42,
+        "veiculo": 226118,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 5652.36
+    },
+    {
+        "cliente": "Cliente_236",
+        "idade": 56,
+        "veiculo": 180359,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 4947.18
+    },
+    {
+        "cliente": "Cliente_237",
+        "idade": 79,
+        "veiculo": 59711,
+        "sinistros": 0,
+        "tempo_habilitacao": 20,
+        "premio": 2879.22
+    },
+    {
+        "cliente": "Cliente_238",
+        "idade": 50,
+        "veiculo": 163026,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 5010.52
+    },
+    {
+        "cliente": "Cliente_239",
+        "idade": 18,
+        "veiculo": 238134,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 5532.68
+    },
+    {
+        "cliente": "Cliente_240",
+        "idade": 74,
+        "veiculo": 122974,
+        "sinistros": 2,
+        "tempo_habilitacao": 18,
+        "premio": 5069.48
+    },
+    {
+        "cliente": "Cliente_241",
+        "idade": 44,
+        "veiculo": 169646,
+        "sinistros": 0,
+        "tempo_habilitacao": 4,
+        "premio": 4552.92
+    },
+    {
+        "cliente": "Cliente_242",
+        "idade": 79,
+        "veiculo": 170168,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 5588.36
+    },
+    {
+        "cliente": "Cliente_243",
+        "idade": 74,
+        "veiculo": 87728,
+        "sinistros": 0,
+        "tempo_habilitacao": 14,
+        "premio": 3364.56
+    },
+    {
+        "cliente": "Cliente_244",
+        "idade": 69,
+        "veiculo": 185088,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 5736.76
+    },
+    {
+        "cliente": "Cliente_245",
+        "idade": 30,
+        "veiculo": 31246,
+        "sinistros": 1,
+        "tempo_habilitacao": 13,
+        "premio": 2074.92
+    },
+    {
+        "cliente": "Cliente_246",
+        "idade": 58,
+        "veiculo": 112263,
+        "sinistros": 2,
+        "tempo_habilitacao": 7,
+        "premio": 4615.26
+    },
+    {
+        "cliente": "Cliente_247",
+        "idade": 20,
+        "veiculo": 31302,
+        "sinistros": 4,
+        "tempo_habilitacao": 44,
+        "premio": 3426.04
+    },
+    {
+        "cliente": "Cliente_248",
+        "idade": 56,
+        "veiculo": 61157,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 3063.14
+    },
+    {
+        "cliente": "Cliente_249",
+        "idade": 23,
+        "veiculo": 74917,
+        "sinistros": 2,
+        "tempo_habilitacao": 19,
+        "premio": 3343.34
+    },
+    {
+        "cliente": "Cliente_250",
+        "idade": 25,
+        "veiculo": 243810,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 6251.2
+    },
+    {
+        "cliente": "Cliente_251",
+        "idade": 44,
+        "veiculo": 116646,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 3992.92
+    },
+    {
+        "cliente": "Cliente_252",
+        "idade": 26,
+        "veiculo": 287552,
+        "sinistros": 2,
+        "tempo_habilitacao": 44,
+        "premio": 7641.04
+    },
+    {
+        "cliente": "Cliente_253",
+        "idade": 79,
+        "veiculo": 79379,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 3272.58
+    },
+    {
+        "cliente": "Cliente_254",
+        "idade": 54,
+        "veiculo": 45053,
+        "sinistros": 0,
+        "tempo_habilitacao": 17,
+        "premio": 2211.06
+    },
+    {
+        "cliente": "Cliente_255",
+        "idade": 50,
+        "veiculo": 151994,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 4289.88
+    },
+    {
+        "cliente": "Cliente_256",
+        "idade": 68,
+        "veiculo": 118723,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 3894.46
+    },
+    {
+        "cliente": "Cliente_257",
+        "idade": 59,
+        "veiculo": 71356,
+        "sinistros": 2,
+        "tempo_habilitacao": 20,
+        "premio": 3812.12
+    },
+    {
+        "cliente": "Cliente_258",
+        "idade": 61,
+        "veiculo": 292933,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 7273.66
+    },
+    {
+        "cliente": "Cliente_259",
+        "idade": 41,
+        "veiculo": 52154,
+        "sinistros": 2,
+        "tempo_habilitacao": 35,
+        "premio": 3158.08
+    },
+    {
+        "cliente": "Cliente_260",
+        "idade": 32,
+        "veiculo": 233942,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 6658.84
+    },
+    {
+        "cliente": "Cliente_261",
+        "idade": 76,
+        "veiculo": 284480,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 7829.6
+    },
+    {
+        "cliente": "Cliente_262",
+        "idade": 71,
+        "veiculo": 52265,
+        "sinistros": 0,
+        "tempo_habilitacao": 44,
+        "premio": 2610.3
+    },
+    {
+        "cliente": "Cliente_263",
+        "idade": 49,
+        "veiculo": 263322,
+        "sinistros": 3,
+        "tempo_habilitacao": 40,
+        "premio": 8001.44
+    },
+    {
+        "cliente": "Cliente_264",
+        "idade": 49,
+        "veiculo": 194944,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 5633.88
+    },
+    {
+        "cliente": "Cliente_265",
+        "idade": 41,
+        "veiculo": 66197,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 2938.94
+    },
+    {
+        "cliente": "Cliente_266",
+        "idade": 58,
+        "veiculo": 174782,
+        "sinistros": 2,
+        "tempo_habilitacao": 7,
+        "premio": 5865.64
+    },
+    {
+        "cliente": "Cliente_267",
+        "idade": 69,
+        "veiculo": 180558,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 5146.16
+    },
+    {
+        "cliente": "Cliente_268",
+        "idade": 66,
+        "veiculo": 91907,
+        "sinistros": 1,
+        "tempo_habilitacao": 1,
+        "premio": 3828.14
+    },
+    {
+        "cliente": "Cliente_269",
+        "idade": 79,
+        "veiculo": 222967,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 6144.34
+    },
+    {
+        "cliente": "Cliente_270",
+        "idade": 66,
+        "veiculo": 252604,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 6542.08
+    },
+    {
+        "cliente": "Cliente_271",
+        "idade": 75,
+        "veiculo": 84772,
+        "sinistros": 1,
+        "tempo_habilitacao": 36,
+        "premio": 3820.44
+    },
+    {
+        "cliente": "Cliente_272",
+        "idade": 69,
+        "veiculo": 146108,
+        "sinistros": 1,
+        "tempo_habilitacao": 13,
+        "premio": 4957.16
+    },
+    {
+        "cliente": "Cliente_273",
+        "idade": 29,
+        "veiculo": 34382,
+        "sinistros": 3,
+        "tempo_habilitacao": 6,
+        "premio": 3122.64
+    },
+    {
+        "cliente": "Cliente_274",
+        "idade": 79,
+        "veiculo": 104291,
+        "sinistros": 3,
+        "tempo_habilitacao": 14,
+        "premio": 5270.82
+    },
+    {
+        "cliente": "Cliente_275",
+        "idade": 56,
+        "veiculo": 154828,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 4436.56
+    },
+    {
+        "cliente": "Cliente_276",
+        "idade": 19,
+        "veiculo": 167550,
+        "sinistros": 2,
+        "tempo_habilitacao": 48,
+        "premio": 5136.0
+    },
+    {
+        "cliente": "Cliente_277",
+        "idade": 20,
+        "veiculo": 252050,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 6341.0
+    },
+    {
+        "cliente": "Cliente_278",
+        "idade": 66,
+        "veiculo": 150330,
+        "sinistros": 2,
+        "tempo_habilitacao": 47,
+        "premio": 5496.6
+    },
+    {
+        "cliente": "Cliente_279",
+        "idade": 54,
+        "veiculo": 91315,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 4136.3
+    },
+    {
+        "cliente": "Cliente_280",
+        "idade": 66,
+        "veiculo": 34153,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 2673.06
+    },
+    {
+        "cliente": "Cliente_281",
+        "idade": 73,
+        "veiculo": 96325,
+        "sinistros": 2,
+        "tempo_habilitacao": 16,
+        "premio": 4521.5
+    },
+    {
+        "cliente": "Cliente_282",
+        "idade": 34,
+        "veiculo": 260773,
+        "sinistros": 2,
+        "tempo_habilitacao": 28,
+        "premio": 7225.46
+    },
+    {
+        "cliente": "Cliente_283",
+        "idade": 76,
+        "veiculo": 75318,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 3646.36
+    },
+    {
+        "cliente": "Cliente_284",
+        "idade": 66,
+        "veiculo": 96077,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 4411.54
+    },
+    {
+        "cliente": "Cliente_285",
+        "idade": 19,
+        "veiculo": 153515,
+        "sinistros": 2,
+        "tempo_habilitacao": 45,
+        "premio": 4855.3
+    },
+    {
+        "cliente": "Cliente_286",
+        "idade": 19,
+        "veiculo": 226988,
+        "sinistros": 1,
+        "tempo_habilitacao": 26,
+        "premio": 5824.76
+    },
+    {
+        "cliente": "Cliente_287",
+        "idade": 45,
+        "veiculo": 145885,
+        "sinistros": 0,
+        "tempo_habilitacao": 28,
+        "premio": 4092.7
+    },
+    {
+        "cliente": "Cliente_288",
+        "idade": 71,
+        "veiculo": 37368,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 2312.36
+    },
+    {
+        "cliente": "Cliente_289",
+        "idade": 40,
+        "veiculo": 166400,
+        "sinistros": 2,
+        "tempo_habilitacao": 45,
+        "premio": 5428.0
+    },
+    {
+        "cliente": "Cliente_290",
+        "idade": 54,
+        "veiculo": 208014,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 5970.28
+    },
+    {
+        "cliente": "Cliente_291",
+        "idade": 49,
+        "veiculo": 111751,
+        "sinistros": 0,
+        "tempo_habilitacao": 31,
+        "premio": 3470.02
+    },
+    {
+        "cliente": "Cliente_292",
+        "idade": 50,
+        "veiculo": 250203,
+        "sinistros": 4,
+        "tempo_habilitacao": 3,
+        "premio": 8254.06
+    },
+    {
+        "cliente": "Cliente_293",
+        "idade": 18,
+        "veiculo": 190987,
+        "sinistros": 3,
+        "tempo_habilitacao": 8,
+        "premio": 6089.74
+    },
+    {
+        "cliente": "Cliente_294",
+        "idade": 36,
+        "veiculo": 231951,
+        "sinistros": 2,
+        "tempo_habilitacao": 24,
+        "premio": 6679.02
+    },
+    {
+        "cliente": "Cliente_295",
+        "idade": 79,
+        "veiculo": 215716,
+        "sinistros": 0,
+        "tempo_habilitacao": 15,
+        "premio": 5999.32
+    },
+    {
+        "cliente": "Cliente_296",
+        "idade": 19,
+        "veiculo": 80279,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 2890.58
+    },
+    {
+        "cliente": "Cliente_297",
+        "idade": 70,
+        "veiculo": 20126,
+        "sinistros": 2,
+        "tempo_habilitacao": 31,
+        "premio": 2952.52
+    },
+    {
+        "cliente": "Cliente_298",
+        "idade": 61,
+        "veiculo": 47632,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 2867.64
+    },
+    {
+        "cliente": "Cliente_299",
+        "idade": 43,
+        "veiculo": 216382,
+        "sinistros": 3,
+        "tempo_habilitacao": 39,
+        "premio": 6972.64
+    },
+    {
+        "cliente": "Cliente_300",
+        "idade": 49,
+        "veiculo": 129945,
+        "sinistros": 1,
+        "tempo_habilitacao": 45,
+        "premio": 4333.9
+    },
+    {
+        "cliente": "Cliente_301",
+        "idade": 23,
+        "veiculo": 270869,
+        "sinistros": 2,
+        "tempo_habilitacao": 2,
+        "premio": 7262.38
+    },
+    {
+        "cliente": "Cliente_302",
+        "idade": 49,
+        "veiculo": 237138,
+        "sinistros": 2,
+        "tempo_habilitacao": 8,
+        "premio": 6977.76
+    },
+    {
+        "cliente": "Cliente_303",
+        "idade": 72,
+        "veiculo": 195399,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 5487.98
+    },
+    {
+        "cliente": "Cliente_304",
+        "idade": 21,
+        "veiculo": 154869,
+        "sinistros": 2,
+        "tempo_habilitacao": 44,
+        "premio": 4912.38
+    },
+    {
+        "cliente": "Cliente_305",
+        "idade": 72,
+        "veiculo": 198954,
+        "sinistros": 0,
+        "tempo_habilitacao": 39,
+        "premio": 5559.08
+    },
+    {
+        "cliente": "Cliente_306",
+        "idade": 28,
+        "veiculo": 164790,
+        "sinistros": 0,
+        "tempo_habilitacao": 42,
+        "premio": 4215.8
+    },
+    {
+        "cliente": "Cliente_307",
+        "idade": 73,
+        "veiculo": 54560,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 3186.2
+    },
+    {
+        "cliente": "Cliente_308",
+        "idade": 76,
+        "veiculo": 152717,
+        "sinistros": 3,
+        "tempo_habilitacao": 35,
+        "premio": 6194.34
+    },
+    {
+        "cliente": "Cliente_309",
+        "idade": 34,
+        "veiculo": 198595,
+        "sinistros": 3,
+        "tempo_habilitacao": 30,
+        "premio": 6481.9
+    },
+    {
+        "cliente": "Cliente_310",
+        "idade": 55,
+        "veiculo": 144085,
+        "sinistros": 0,
+        "tempo_habilitacao": 10,
+        "premio": 4206.7
+    },
+    {
+        "cliente": "Cliente_311",
+        "idade": 41,
+        "veiculo": 120158,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 4018.16
+    },
+    {
+        "cliente": "Cliente_312",
+        "idade": 22,
+        "veiculo": 204245,
+        "sinistros": 1,
+        "tempo_habilitacao": 18,
+        "premio": 5414.9
+    },
+    {
+        "cliente": "Cliente_313",
+        "idade": 69,
+        "veiculo": 188502,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 5305.04
+    },
+    {
+        "cliente": "Cliente_314",
+        "idade": 51,
+        "veiculo": 162766,
+        "sinistros": 1,
+        "tempo_habilitacao": 29,
+        "premio": 5020.32
+    },
+    {
+        "cliente": "Cliente_315",
+        "idade": 23,
+        "veiculo": 77545,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 2895.9
+    },
+    {
+        "cliente": "Cliente_316",
+        "idade": 39,
+        "veiculo": 33224,
+        "sinistros": 2,
+        "tempo_habilitacao": 34,
+        "premio": 2749.48
+    },
+    {
+        "cliente": "Cliente_317",
+        "idade": 28,
+        "veiculo": 60738,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 2634.76
+    },
+    {
+        "cliente": "Cliente_318",
+        "idade": 65,
+        "veiculo": 200760,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 5490.2
+    },
+    {
+        "cliente": "Cliente_319",
+        "idade": 33,
+        "veiculo": 259690,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 6688.8
+    },
+    {
+        "cliente": "Cliente_320",
+        "idade": 50,
+        "veiculo": 159649,
+        "sinistros": 5,
+        "tempo_habilitacao": 5,
+        "premio": 6942.98
+    },
+    {
+        "cliente": "Cliente_321",
+        "idade": 26,
+        "veiculo": 28070,
+        "sinistros": 3,
+        "tempo_habilitacao": 30,
+        "premio": 2951.4
+    },
+    {
+        "cliente": "Cliente_322",
+        "idade": 77,
+        "veiculo": 146161,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 5078.22
+    },
+    {
+        "cliente": "Cliente_323",
+        "idade": 76,
+        "veiculo": 28666,
+        "sinistros": 2,
+        "tempo_habilitacao": 46,
+        "premio": 3213.32
+    },
+    {
+        "cliente": "Cliente_324",
+        "idade": 23,
+        "veiculo": 157855,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 4502.1
+    },
+    {
+        "cliente": "Cliente_325",
+        "idade": 33,
+        "veiculo": 61914,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 2733.28
+    },
+    {
+        "cliente": "Cliente_326",
+        "idade": 46,
+        "veiculo": 221579,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 6621.58
+    },
+    {
+        "cliente": "Cliente_327",
+        "idade": 20,
+        "veiculo": 147738,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 4254.76
+    },
+    {
+        "cliente": "Cliente_328",
+        "idade": 37,
+        "veiculo": 266965,
+        "sinistros": 3,
+        "tempo_habilitacao": 6,
+        "premio": 7894.3
+    },
+    {
+        "cliente": "Cliente_329",
+        "idade": 77,
+        "veiculo": 238967,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 7434.34
+    },
+    {
+        "cliente": "Cliente_330",
+        "idade": 76,
+        "veiculo": 114270,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 4425.4
+    },
+    {
+        "cliente": "Cliente_331",
+        "idade": 53,
+        "veiculo": 286901,
+        "sinistros": 1,
+        "tempo_habilitacao": 18,
+        "premio": 7533.02
+    },
+    {
+        "cliente": "Cliente_332",
+        "idade": 36,
+        "veiculo": 39097,
+        "sinistros": 2,
+        "tempo_habilitacao": 15,
+        "premio": 2821.94
+    },
+    {
+        "cliente": "Cliente_333",
+        "idade": 43,
+        "veiculo": 161467,
+        "sinistros": 0,
+        "tempo_habilitacao": 40,
+        "premio": 4374.34
+    },
+    {
+        "cliente": "Cliente_334",
+        "idade": 20,
+        "veiculo": 167313,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 4146.26
+    },
+    {
+        "cliente": "Cliente_335",
+        "idade": 36,
+        "veiculo": 178768,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 5115.36
+    },
+    {
+        "cliente": "Cliente_336",
+        "idade": 37,
+        "veiculo": 266726,
+        "sinistros": 1,
+        "tempo_habilitacao": 37,
+        "premio": 6889.52
+    },
+    {
+        "cliente": "Cliente_337",
+        "idade": 49,
+        "veiculo": 66163,
+        "sinistros": 0,
+        "tempo_habilitacao": 10,
+        "premio": 2558.26
+    },
+    {
+        "cliente": "Cliente_338",
+        "idade": 24,
+        "veiculo": 39816,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 2156.32
+    },
+    {
+        "cliente": "Cliente_339",
+        "idade": 69,
+        "veiculo": 253619,
+        "sinistros": 4,
+        "tempo_habilitacao": 6,
+        "premio": 8607.38
+    },
+    {
+        "cliente": "Cliente_340",
+        "idade": 58,
+        "veiculo": 175989,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 4889.78
+    },
+    {
+        "cliente": "Cliente_341",
+        "idade": 50,
+        "veiculo": 116731,
+        "sinistros": 0,
+        "tempo_habilitacao": 3,
+        "premio": 3584.62
+    },
+    {
+        "cliente": "Cliente_342",
+        "idade": 57,
+        "veiculo": 172638,
+        "sinistros": 0,
+        "tempo_habilitacao": 42,
+        "premio": 4807.76
+    },
+    {
+        "cliente": "Cliente_343",
+        "idade": 56,
+        "veiculo": 226524,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 6370.48
+    },
+    {
+        "cliente": "Cliente_344",
+        "idade": 35,
+        "veiculo": 82823,
+        "sinistros": 3,
+        "tempo_habilitacao": 43,
+        "premio": 4181.46
+    },
+    {
+        "cliente": "Cliente_345",
+        "idade": 57,
+        "veiculo": 171878,
+        "sinistros": 0,
+        "tempo_habilitacao": 17,
+        "premio": 4792.56
+    },
+    {
+        "cliente": "Cliente_346",
+        "idade": 18,
+        "veiculo": 226592,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 6301.84
+    },
+    {
+        "cliente": "Cliente_347",
+        "idade": 28,
+        "veiculo": 21759,
+        "sinistros": 0,
+        "tempo_habilitacao": 4,
+        "premio": 1355.18
+    },
+    {
+        "cliente": "Cliente_348",
+        "idade": 45,
+        "veiculo": 277164,
+        "sinistros": 4,
+        "tempo_habilitacao": 4,
+        "premio": 8718.28
+    },
+    {
+        "cliente": "Cliente_349",
+        "idade": 74,
+        "veiculo": 153554,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 5181.08
+    },
+    {
+        "cliente": "Cliente_350",
+        "idade": 42,
+        "veiculo": 113501,
+        "sinistros": 1,
+        "tempo_habilitacao": 41,
+        "premio": 3900.02
+    },
+    {
+        "cliente": "Cliente_351",
+        "idade": 67,
+        "veiculo": 284223,
+        "sinistros": 3,
+        "tempo_habilitacao": 19,
+        "premio": 8689.46
+    },
+    {
+        "cliente": "Cliente_352",
+        "idade": 40,
+        "veiculo": 79676,
+        "sinistros": 2,
+        "tempo_habilitacao": 5,
+        "premio": 3693.52
+    },
+    {
+        "cliente": "Cliente_353",
+        "idade": 48,
+        "veiculo": 237516,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 6470.32
+    },
+    {
+        "cliente": "Cliente_354",
+        "idade": 47,
+        "veiculo": 193532,
+        "sinistros": 1,
+        "tempo_habilitacao": 22,
+        "premio": 5575.64
+    },
+    {
+        "cliente": "Cliente_355",
+        "idade": 59,
+        "veiculo": 110397,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 4092.94
+    },
+    {
+        "cliente": "Cliente_356",
+        "idade": 52,
+        "veiculo": 92847,
+        "sinistros": 3,
+        "tempo_habilitacao": 35,
+        "premio": 4636.94
+    },
+    {
+        "cliente": "Cliente_357",
+        "idade": 24,
+        "veiculo": 113607,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 4132.14
+    },
+    {
+        "cliente": "Cliente_358",
+        "idade": 77,
+        "veiculo": 240178,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 6458.56
+    },
+    {
+        "cliente": "Cliente_359",
+        "idade": 33,
+        "veiculo": 169521,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 4885.42
+    },
+    {
+        "cliente": "Cliente_360",
+        "idade": 43,
+        "veiculo": 84077,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 2826.54
+    },
+    {
+        "cliente": "Cliente_361",
+        "idade": 65,
+        "veiculo": 199374,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 5462.48
+    },
+    {
+        "cliente": "Cliente_362",
+        "idade": 74,
+        "veiculo": 277009,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 7150.18
+    },
+    {
+        "cliente": "Cliente_363",
+        "idade": 69,
+        "veiculo": 157717,
+        "sinistros": 2,
+        "tempo_habilitacao": 13,
+        "premio": 5689.34
+    },
+    {
+        "cliente": "Cliente_364",
+        "idade": 77,
+        "veiculo": 58000,
+        "sinistros": 0,
+        "tempo_habilitacao": 42,
+        "premio": 2815.0
+    },
+    {
+        "cliente": "Cliente_365",
+        "idade": 66,
+        "veiculo": 46737,
+        "sinistros": 1,
+        "tempo_habilitacao": 3,
+        "premio": 2924.74
+    },
+    {
+        "cliente": "Cliente_366",
+        "idade": 19,
+        "veiculo": 293629,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 6657.58
+    },
+    {
+        "cliente": "Cliente_367",
+        "idade": 18,
+        "veiculo": 206240,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 5394.8
+    },
+    {
+        "cliente": "Cliente_368",
+        "idade": 65,
+        "veiculo": 72487,
+        "sinistros": 0,
+        "tempo_habilitacao": 23,
+        "premio": 2924.74
+    },
+    {
+        "cliente": "Cliente_369",
+        "idade": 79,
+        "veiculo": 294486,
+        "sinistros": 0,
+        "tempo_habilitacao": 14,
+        "premio": 7574.72
+    },
+    {
+        "cliente": "Cliente_370",
+        "idade": 29,
+        "veiculo": 98623,
+        "sinistros": 0,
+        "tempo_habilitacao": 33,
+        "premio": 2907.46
+    },
+    {
+        "cliente": "Cliente_371",
+        "idade": 22,
+        "veiculo": 203675,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 4903.5
+    },
+    {
+        "cliente": "Cliente_372",
+        "idade": 54,
+        "veiculo": 233046,
+        "sinistros": 1,
+        "tempo_habilitacao": 49,
+        "premio": 6470.92
+    },
+    {
+        "cliente": "Cliente_373",
+        "idade": 49,
+        "veiculo": 125947,
+        "sinistros": 1,
+        "tempo_habilitacao": 41,
+        "premio": 4253.94
+    },
+    {
+        "cliente": "Cliente_374",
+        "idade": 76,
+        "veiculo": 148177,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 4603.54
+    },
+    {
+        "cliente": "Cliente_375",
+        "idade": 72,
+        "veiculo": 236454,
+        "sinistros": 2,
+        "tempo_habilitacao": 23,
+        "premio": 7309.08
+    },
+    {
+        "cliente": "Cliente_376",
+        "idade": 26,
+        "veiculo": 129575,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 3981.5
+    },
+    {
+        "cliente": "Cliente_377",
+        "idade": 58,
+        "veiculo": 227606,
+        "sinistros": 1,
+        "tempo_habilitacao": 19,
+        "premio": 6422.12
+    },
+    {
+        "cliente": "Cliente_378",
+        "idade": 52,
+        "veiculo": 96218,
+        "sinistros": 3,
+        "tempo_habilitacao": 47,
+        "premio": 4704.36
+    },
+    {
+        "cliente": "Cliente_379",
+        "idade": 36,
+        "veiculo": 83230,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 2704.6
+    },
+    {
+        "cliente": "Cliente_380",
+        "idade": 65,
+        "veiculo": 265756,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 6790.12
+    },
+    {
+        "cliente": "Cliente_381",
+        "idade": 33,
+        "veiculo": 182552,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 5146.04
+    },
+    {
+        "cliente": "Cliente_382",
+        "idade": 20,
+        "veiculo": 59986,
+        "sinistros": 2,
+        "tempo_habilitacao": 30,
+        "premio": 2999.72
+    },
+    {
+        "cliente": "Cliente_383",
+        "idade": 37,
+        "veiculo": 175232,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 5059.64
+    },
+    {
+        "cliente": "Cliente_384",
+        "idade": 41,
+        "veiculo": 121358,
+        "sinistros": 3,
+        "tempo_habilitacao": 28,
+        "premio": 5042.16
+    },
+    {
+        "cliente": "Cliente_385",
+        "idade": 71,
+        "veiculo": 93506,
+        "sinistros": 1,
+        "tempo_habilitacao": 34,
+        "premio": 3935.12
+    },
+    {
+        "cliente": "Cliente_386",
+        "idade": 73,
+        "veiculo": 54911,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 2693.22
+    },
+    {
+        "cliente": "Cliente_387",
+        "idade": 50,
+        "veiculo": 226111,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 5772.22
+    },
+    {
+        "cliente": "Cliente_388",
+        "idade": 41,
+        "veiculo": 104458,
+        "sinistros": 2,
+        "tempo_habilitacao": 47,
+        "premio": 4204.16
+    },
+    {
+        "cliente": "Cliente_389",
+        "idade": 69,
+        "veiculo": 32175,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 2678.5
+    },
+    {
+        "cliente": "Cliente_390",
+        "idade": 28,
+        "veiculo": 141300,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 4246.0
+    },
+    {
+        "cliente": "Cliente_391",
+        "idade": 66,
+        "veiculo": 106925,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 4628.5
+    },
+    {
+        "cliente": "Cliente_392",
+        "idade": 25,
+        "veiculo": 264446,
+        "sinistros": 0,
+        "tempo_habilitacao": 42,
+        "premio": 6163.92
+    },
+    {
+        "cliente": "Cliente_393",
+        "idade": 53,
+        "veiculo": 86358,
+        "sinistros": 2,
+        "tempo_habilitacao": 46,
+        "premio": 4022.16
+    },
+    {
+        "cliente": "Cliente_394",
+        "idade": 55,
+        "veiculo": 67057,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 3166.14
+    },
+    {
+        "cliente": "Cliente_395",
+        "idade": 57,
+        "veiculo": 288294,
+        "sinistros": 1,
+        "tempo_habilitacao": 41,
+        "premio": 7620.88
+    },
+    {
+        "cliente": "Cliente_396",
+        "idade": 37,
+        "veiculo": 286569,
+        "sinistros": 4,
+        "tempo_habilitacao": 25,
+        "premio": 8786.38
+    },
+    {
+        "cliente": "Cliente_397",
+        "idade": 79,
+        "veiculo": 274726,
+        "sinistros": 0,
+        "tempo_habilitacao": 14,
+        "premio": 7179.52
+    },
+    {
+        "cliente": "Cliente_398",
+        "idade": 52,
+        "veiculo": 298176,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 7743.52
+    },
+    {
+        "cliente": "Cliente_399",
+        "idade": 65,
+        "veiculo": 22198,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 2418.96
+    },
+    {
+        "cliente": "Cliente_400",
+        "idade": 79,
+        "veiculo": 204466,
+        "sinistros": 0,
+        "tempo_habilitacao": 34,
+        "premio": 5774.32
+    },
+    {
+        "cliente": "Cliente_401",
+        "idade": 42,
+        "veiculo": 187292,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 5375.84
+    },
+    {
+        "cliente": "Cliente_402",
+        "idade": 52,
+        "veiculo": 164931,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 5078.62
+    },
+    {
+        "cliente": "Cliente_403",
+        "idade": 42,
+        "veiculo": 182491,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 4779.82
+    },
+    {
+        "cliente": "Cliente_404",
+        "idade": 46,
+        "veiculo": 280910,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 6808.2
+    },
+    {
+        "cliente": "Cliente_405",
+        "idade": 35,
+        "veiculo": 43236,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 2389.72
+    },
+    {
+        "cliente": "Cliente_406",
+        "idade": 63,
+        "veiculo": 107955,
+        "sinistros": 3,
+        "tempo_habilitacao": 21,
+        "premio": 5104.1
+    },
+    {
+        "cliente": "Cliente_407",
+        "idade": 35,
+        "veiculo": 236586,
+        "sinistros": 1,
+        "tempo_habilitacao": 22,
+        "premio": 6256.72
+    },
+    {
+        "cliente": "Cliente_408",
+        "idade": 19,
+        "veiculo": 123145,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 3247.9
+    },
+    {
+        "cliente": "Cliente_409",
+        "idade": 71,
+        "veiculo": 166430,
+        "sinistros": 1,
+        "tempo_habilitacao": 7,
+        "premio": 5393.6
+    },
+    {
+        "cliente": "Cliente_410",
+        "idade": 52,
+        "veiculo": 250785,
+        "sinistros": 2,
+        "tempo_habilitacao": 17,
+        "premio": 7295.7
+    },
+    {
+        "cliente": "Cliente_411",
+        "idade": 33,
+        "veiculo": 114914,
+        "sinistros": 3,
+        "tempo_habilitacao": 2,
+        "premio": 4793.28
+    },
+    {
+        "cliente": "Cliente_412",
+        "idade": 78,
+        "veiculo": 227990,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 6729.8
+    },
+    {
+        "cliente": "Cliente_413",
+        "idade": 58,
+        "veiculo": 34596,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 3061.92
+    },
+    {
+        "cliente": "Cliente_414",
+        "idade": 53,
+        "veiculo": 152351,
+        "sinistros": 1,
+        "tempo_habilitacao": 18,
+        "premio": 4842.02
+    },
+    {
+        "cliente": "Cliente_415",
+        "idade": 50,
+        "veiculo": 214269,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 6035.38
+    },
+    {
+        "cliente": "Cliente_416",
+        "idade": 21,
+        "veiculo": 158155,
+        "sinistros": 2,
+        "tempo_habilitacao": 16,
+        "premio": 4978.1
+    },
+    {
+        "cliente": "Cliente_417",
+        "idade": 50,
+        "veiculo": 140674,
+        "sinistros": 0,
+        "tempo_habilitacao": 49,
+        "premio": 4063.48
+    },
+    {
+        "cliente": "Cliente_418",
+        "idade": 31,
+        "veiculo": 277529,
+        "sinistros": 2,
+        "tempo_habilitacao": 18,
+        "premio": 7515.58
+    },
+    {
+        "cliente": "Cliente_419",
+        "idade": 38,
+        "veiculo": 260469,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 6279.38
+    },
+    {
+        "cliente": "Cliente_420",
+        "idade": 65,
+        "veiculo": 276713,
+        "sinistros": 1,
+        "tempo_habilitacao": 26,
+        "premio": 7509.26
+    },
+    {
+        "cliente": "Cliente_421",
+        "idade": 37,
+        "veiculo": 39063,
+        "sinistros": 2,
+        "tempo_habilitacao": 16,
+        "premio": 2836.26
+    },
+    {
+        "cliente": "Cliente_422",
+        "idade": 73,
+        "veiculo": 87642,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 3347.84
+    },
+    {
+        "cliente": "Cliente_423",
+        "idade": 25,
+        "veiculo": 110093,
+        "sinistros": 3,
+        "tempo_habilitacao": 44,
+        "premio": 4576.86
+    },
+    {
+        "cliente": "Cliente_424",
+        "idade": 24,
+        "veiculo": 237215,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 6104.3
+    },
+    {
+        "cliente": "Cliente_425",
+        "idade": 20,
+        "veiculo": 202992,
+        "sinistros": 2,
+        "tempo_habilitacao": 47,
+        "premio": 5859.84
+    },
+    {
+        "cliente": "Cliente_426",
+        "idade": 34,
+        "veiculo": 179601,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 4602.02
+    },
+    {
+        "cliente": "Cliente_427",
+        "idade": 50,
+        "veiculo": 55954,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 2369.08
+    },
+    {
+        "cliente": "Cliente_428",
+        "idade": 65,
+        "veiculo": 47856,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 2932.12
+    },
+    {
+        "cliente": "Cliente_429",
+        "idade": 29,
+        "veiculo": 22573,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 1386.46
+    },
+    {
+        "cliente": "Cliente_430",
+        "idade": 76,
+        "veiculo": 55367,
+        "sinistros": 2,
+        "tempo_habilitacao": 13,
+        "premio": 3747.34
+    },
+    {
+        "cliente": "Cliente_431",
+        "idade": 68,
+        "veiculo": 257804,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 7176.08
+    },
+    {
+        "cliente": "Cliente_432",
+        "idade": 39,
+        "veiculo": 43752,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 2460.04
+    },
+    {
+        "cliente": "Cliente_433",
+        "idade": 72,
+        "veiculo": 168757,
+        "sinistros": 4,
+        "tempo_habilitacao": 2,
+        "premio": 6955.14
+    },
+    {
+        "cliente": "Cliente_434",
+        "idade": 39,
+        "veiculo": 136739,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 4819.78
+    },
+    {
+        "cliente": "Cliente_435",
+        "idade": 63,
+        "veiculo": 258009,
+        "sinistros": 1,
+        "tempo_habilitacao": 27,
+        "premio": 7105.18
+    },
+    {
+        "cliente": "Cliente_436",
+        "idade": 47,
+        "veiculo": 276028,
+        "sinistros": 0,
+        "tempo_habilitacao": 27,
+        "premio": 6725.56
+    },
+    {
+        "cliente": "Cliente_437",
+        "idade": 55,
+        "veiculo": 227980,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 6384.6
+    },
+    {
+        "cliente": "Cliente_438",
+        "idade": 55,
+        "veiculo": 276609,
+        "sinistros": 2,
+        "tempo_habilitacao": 8,
+        "premio": 7857.18
+    },
+    {
+        "cliente": "Cliente_439",
+        "idade": 62,
+        "veiculo": 208456,
+        "sinistros": 1,
+        "tempo_habilitacao": 7,
+        "premio": 6099.12
+    },
+    {
+        "cliente": "Cliente_440",
+        "idade": 68,
+        "veiculo": 51653,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 2553.06
+    },
+    {
+        "cliente": "Cliente_441",
+        "idade": 71,
+        "veiculo": 177729,
+        "sinistros": 0,
+        "tempo_habilitacao": 46,
+        "premio": 5119.58
+    },
+    {
+        "cliente": "Cliente_442",
+        "idade": 25,
+        "veiculo": 248504,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 6345.08
+    },
+    {
+        "cliente": "Cliente_443",
+        "idade": 44,
+        "veiculo": 141829,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 4996.58
+    },
+    {
+        "cliente": "Cliente_444",
+        "idade": 44,
+        "veiculo": 148377,
+        "sinistros": 1,
+        "tempo_habilitacao": 13,
+        "premio": 4627.54
+    },
+    {
+        "cliente": "Cliente_445",
+        "idade": 51,
+        "veiculo": 21622,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 2197.44
+    },
+    {
+        "cliente": "Cliente_446",
+        "idade": 38,
+        "veiculo": 68756,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 2945.12
+    },
+    {
+        "cliente": "Cliente_447",
+        "idade": 47,
+        "veiculo": 60809,
+        "sinistros": 4,
+        "tempo_habilitacao": 17,
+        "premio": 4421.18
+    },
+    {
+        "cliente": "Cliente_448",
+        "idade": 50,
+        "veiculo": 36725,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 1984.5
+    },
+    {
+        "cliente": "Cliente_449",
+        "idade": 45,
+        "veiculo": 212468,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 5924.36
+    },
+    {
+        "cliente": "Cliente_450",
+        "idade": 64,
+        "veiculo": 71226,
+        "sinistros": 1,
+        "tempo_habilitacao": 8,
+        "premio": 3384.52
+    },
+    {
+        "cliente": "Cliente_451",
+        "idade": 50,
+        "veiculo": 101182,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 3273.64
+    },
+    {
+        "cliente": "Cliente_452",
+        "idade": 22,
+        "veiculo": 49402,
+        "sinistros": 4,
+        "tempo_habilitacao": 26,
+        "premio": 3818.04
+    },
+    {
+        "cliente": "Cliente_453",
+        "idade": 77,
+        "veiculo": 24263,
+        "sinistros": 0,
+        "tempo_habilitacao": 16,
+        "premio": 2140.26
+    },
+    {
+        "cliente": "Cliente_454",
+        "idade": 78,
+        "veiculo": 247595,
+        "sinistros": 1,
+        "tempo_habilitacao": 36,
+        "premio": 7121.9
+    },
+    {
+        "cliente": "Cliente_455",
+        "idade": 65,
+        "veiculo": 197900,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 5933.0
+    },
+    {
+        "cliente": "Cliente_456",
+        "idade": 36,
+        "veiculo": 67924,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 3398.48
+    },
+    {
+        "cliente": "Cliente_457",
+        "idade": 21,
+        "veiculo": 244137,
+        "sinistros": 2,
+        "tempo_habilitacao": 47,
+        "premio": 6697.74
+    },
+    {
+        "cliente": "Cliente_458",
+        "idade": 52,
+        "veiculo": 180445,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 5888.9
+    },
+    {
+        "cliente": "Cliente_459",
+        "idade": 66,
+        "veiculo": 187469,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 5239.38
+    },
+    {
+        "cliente": "Cliente_460",
+        "idade": 34,
+        "veiculo": 121371,
+        "sinistros": 0,
+        "tempo_habilitacao": 30,
+        "premio": 3437.42
+    },
+    {
+        "cliente": "Cliente_461",
+        "idade": 61,
+        "veiculo": 58709,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 3089.18
+    },
+    {
+        "cliente": "Cliente_462",
+        "idade": 45,
+        "veiculo": 212192,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 5918.84
+    },
+    {
+        "cliente": "Cliente_463",
+        "idade": 47,
+        "veiculo": 170322,
+        "sinistros": 3,
+        "tempo_habilitacao": 14,
+        "premio": 6111.44
+    },
+    {
+        "cliente": "Cliente_464",
+        "idade": 46,
+        "veiculo": 41172,
+        "sinistros": 4,
+        "tempo_habilitacao": 10,
+        "premio": 4013.44
+    },
+    {
+        "cliente": "Cliente_465",
+        "idade": 63,
+        "veiculo": 31555,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 2076.1
+    },
+    {
+        "cliente": "Cliente_466",
+        "idade": 70,
+        "veiculo": 73276,
+        "sinistros": 3,
+        "tempo_habilitacao": 45,
+        "premio": 4515.52
+    },
+    {
+        "cliente": "Cliente_467",
+        "idade": 23,
+        "veiculo": 77492,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 2394.84
+    },
+    {
+        "cliente": "Cliente_468",
+        "idade": 52,
+        "veiculo": 204074,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 6361.48
+    },
+    {
+        "cliente": "Cliente_469",
+        "idade": 77,
+        "veiculo": 276010,
+        "sinistros": 2,
+        "tempo_habilitacao": 3,
+        "premio": 8175.2
+    },
+    {
+        "cliente": "Cliente_470",
+        "idade": 58,
+        "veiculo": 242320,
+        "sinistros": 2,
+        "tempo_habilitacao": 15,
+        "premio": 7216.4
+    },
+    {
+        "cliente": "Cliente_471",
+        "idade": 54,
+        "veiculo": 31046,
+        "sinistros": 1,
+        "tempo_habilitacao": 36,
+        "premio": 2430.92
+    },
+    {
+        "cliente": "Cliente_472",
+        "idade": 41,
+        "veiculo": 248071,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 6076.42
+    },
+    {
+        "cliente": "Cliente_473",
+        "idade": 46,
+        "veiculo": 204374,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 5777.48
+    },
+    {
+        "cliente": "Cliente_474",
+        "idade": 66,
+        "veiculo": 286997,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 7229.94
+    },
+    {
+        "cliente": "Cliente_475",
+        "idade": 63,
+        "veiculo": 140900,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 4263.0
+    },
+    {
+        "cliente": "Cliente_476",
+        "idade": 70,
+        "veiculo": 79129,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 3632.58
+    },
+    {
+        "cliente": "Cliente_477",
+        "idade": 48,
+        "veiculo": 257091,
+        "sinistros": 3,
+        "tempo_habilitacao": 21,
+        "premio": 7861.82
+    },
+    {
+        "cliente": "Cliente_478",
+        "idade": 52,
+        "veiculo": 225550,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 5791.0
+    },
+    {
+        "cliente": "Cliente_479",
+        "idade": 77,
+        "veiculo": 264883,
+        "sinistros": 3,
+        "tempo_habilitacao": 27,
+        "premio": 8452.66
+    },
+    {
+        "cliente": "Cliente_480",
+        "idade": 50,
+        "veiculo": 134130,
+        "sinistros": 3,
+        "tempo_habilitacao": 29,
+        "premio": 5432.6
+    },
+    {
+        "cliente": "Cliente_481",
+        "idade": 69,
+        "veiculo": 166922,
+        "sinistros": 2,
+        "tempo_habilitacao": 20,
+        "premio": 5873.44
+    },
+    {
+        "cliente": "Cliente_482",
+        "idade": 78,
+        "veiculo": 141789,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 5005.78
+    },
+    {
+        "cliente": "Cliente_483",
+        "idade": 38,
+        "veiculo": 175130,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 5072.6
+    },
+    {
+        "cliente": "Cliente_484",
+        "idade": 49,
+        "veiculo": 196492,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 5164.84
+    },
+    {
+        "cliente": "Cliente_485",
+        "idade": 40,
+        "veiculo": 58890,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 2777.8
+    },
+    {
+        "cliente": "Cliente_486",
+        "idade": 50,
+        "veiculo": 86017,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 3970.34
+    },
+    {
+        "cliente": "Cliente_487",
+        "idade": 20,
+        "veiculo": 198376,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 5767.52
+    },
+    {
+        "cliente": "Cliente_488",
+        "idade": 35,
+        "veiculo": 183993,
+        "sinistros": 0,
+        "tempo_habilitacao": 16,
+        "premio": 4704.86
+    },
+    {
+        "cliente": "Cliente_489",
+        "idade": 42,
+        "veiculo": 152596,
+        "sinistros": 2,
+        "tempo_habilitacao": 18,
+        "premio": 5181.92
+    },
+    {
+        "cliente": "Cliente_490",
+        "idade": 59,
+        "veiculo": 120424,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 3793.48
+    },
+    {
+        "cliente": "Cliente_491",
+        "idade": 48,
+        "veiculo": 297192,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 7163.84
+    },
+    {
+        "cliente": "Cliente_492",
+        "idade": 71,
+        "veiculo": 188976,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 5844.52
+    },
+    {
+        "cliente": "Cliente_493",
+        "idade": 75,
+        "veiculo": 54008,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 2705.16
+    },
+    {
+        "cliente": "Cliente_494",
+        "idade": 20,
+        "veiculo": 225738,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 5314.76
+    },
+    {
+        "cliente": "Cliente_495",
+        "idade": 57,
+        "veiculo": 103559,
+        "sinistros": 3,
+        "tempo_habilitacao": 23,
+        "premio": 4926.18
+    },
+    {
+        "cliente": "Cliente_496",
+        "idade": 63,
+        "veiculo": 75337,
+        "sinistros": 1,
+        "tempo_habilitacao": 34,
+        "premio": 3451.74
+    },
+    {
+        "cliente": "Cliente_497",
+        "idade": 41,
+        "veiculo": 295494,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 7024.88
+    },
+    {
+        "cliente": "Cliente_498",
+        "idade": 67,
+        "veiculo": 44354,
+        "sinistros": 3,
+        "tempo_habilitacao": 43,
+        "premio": 3892.08
+    },
+    {
+        "cliente": "Cliente_499",
+        "idade": 49,
+        "veiculo": 65186,
+        "sinistros": 1,
+        "tempo_habilitacao": 29,
+        "premio": 3038.72
+    },
+    {
+        "cliente": "Cliente_500",
+        "idade": 64,
+        "veiculo": 48145,
+        "sinistros": 2,
+        "tempo_habilitacao": 36,
+        "premio": 3422.9
+    },
+    {
+        "cliente": "Cliente_501",
+        "idade": 39,
+        "veiculo": 106123,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 4207.46
+    },
+    {
+        "cliente": "Cliente_502",
+        "idade": 40,
+        "veiculo": 226258,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 6125.16
+    },
+    {
+        "cliente": "Cliente_503",
+        "idade": 19,
+        "veiculo": 236541,
+        "sinistros": 3,
+        "tempo_habilitacao": 36,
+        "premio": 7015.82
+    },
+    {
+        "cliente": "Cliente_504",
+        "idade": 44,
+        "veiculo": 40581,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 2471.62
+    },
+    {
+        "cliente": "Cliente_505",
+        "idade": 59,
+        "veiculo": 108929,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 4063.58
+    },
+    {
+        "cliente": "Cliente_506",
+        "idade": 19,
+        "veiculo": 71474,
+        "sinistros": 1,
+        "tempo_habilitacao": 19,
+        "premio": 2714.48
+    },
+    {
+        "cliente": "Cliente_507",
+        "idade": 43,
+        "veiculo": 111748,
+        "sinistros": 0,
+        "tempo_habilitacao": 38,
+        "premio": 3379.96
+    },
+    {
+        "cliente": "Cliente_508",
+        "idade": 34,
+        "veiculo": 145995,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 4429.9
+    },
+    {
+        "cliente": "Cliente_509",
+        "idade": 57,
+        "veiculo": 265690,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 7168.8
+    },
+    {
+        "cliente": "Cliente_510",
+        "idade": 50,
+        "veiculo": 289104,
+        "sinistros": 0,
+        "tempo_habilitacao": 15,
+        "premio": 7032.08
+    },
+    {
+        "cliente": "Cliente_511",
+        "idade": 26,
+        "veiculo": 200553,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 5401.06
+    },
+    {
+        "cliente": "Cliente_512",
+        "idade": 60,
+        "veiculo": 56408,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 2528.16
+    },
+    {
+        "cliente": "Cliente_513",
+        "idade": 71,
+        "veiculo": 279568,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 7656.36
+    },
+    {
+        "cliente": "Cliente_514",
+        "idade": 65,
+        "veiculo": 171563,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 5406.26
+    },
+    {
+        "cliente": "Cliente_515",
+        "idade": 56,
+        "veiculo": 152413,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 4388.26
+    },
+    {
+        "cliente": "Cliente_516",
+        "idade": 46,
+        "veiculo": 195695,
+        "sinistros": 1,
+        "tempo_habilitacao": 5,
+        "premio": 5603.9
+    },
+    {
+        "cliente": "Cliente_517",
+        "idade": 59,
+        "veiculo": 110327,
+        "sinistros": 0,
+        "tempo_habilitacao": 20,
+        "premio": 3591.54
+    },
+    {
+        "cliente": "Cliente_518",
+        "idade": 72,
+        "veiculo": 222503,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 6530.06
+    },
+    {
+        "cliente": "Cliente_519",
+        "idade": 43,
+        "veiculo": 163326,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 4911.52
+    },
+    {
+        "cliente": "Cliente_520",
+        "idade": 52,
+        "veiculo": 202932,
+        "sinistros": 3,
+        "tempo_habilitacao": 37,
+        "premio": 6838.64
+    },
+    {
+        "cliente": "Cliente_521",
+        "idade": 67,
+        "veiculo": 31344,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 3131.88
+    },
+    {
+        "cliente": "Cliente_522",
+        "idade": 42,
+        "veiculo": 87957,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 3889.14
+    },
+    {
+        "cliente": "Cliente_523",
+        "idade": 41,
+        "veiculo": 125423,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 4623.46
+    },
+    {
+        "cliente": "Cliente_524",
+        "idade": 30,
+        "veiculo": 166968,
+        "sinistros": 0,
+        "tempo_habilitacao": 44,
+        "premio": 4289.36
+    },
+    {
+        "cliente": "Cliente_525",
+        "idade": 77,
+        "veiculo": 206833,
+        "sinistros": 5,
+        "tempo_habilitacao": 34,
+        "premio": 8291.66
+    },
+    {
+        "cliente": "Cliente_526",
+        "idade": 75,
+        "veiculo": 213624,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 5897.48
+    },
+    {
+        "cliente": "Cliente_527",
+        "idade": 24,
+        "veiculo": 271147,
+        "sinistros": 0,
+        "tempo_habilitacao": 42,
+        "premio": 6282.94
+    },
+    {
+        "cliente": "Cliente_528",
+        "idade": 74,
+        "veiculo": 97454,
+        "sinistros": 2,
+        "tempo_habilitacao": 9,
+        "premio": 4559.08
+    },
+    {
+        "cliente": "Cliente_529",
+        "idade": 53,
+        "veiculo": 277594,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 7846.88
+    },
+    {
+        "cliente": "Cliente_530",
+        "idade": 62,
+        "veiculo": 57641,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 3082.82
+    },
+    {
+        "cliente": "Cliente_531",
+        "idade": 37,
+        "veiculo": 49711,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 2049.22
+    },
+    {
+        "cliente": "Cliente_532",
+        "idade": 18,
+        "veiculo": 163254,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 4535.08
+    },
+    {
+        "cliente": "Cliente_533",
+        "idade": 25,
+        "veiculo": 107833,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 3031.66
+    },
+    {
+        "cliente": "Cliente_534",
+        "idade": 63,
+        "veiculo": 64813,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 3741.26
+    },
+    {
+        "cliente": "Cliente_535",
+        "idade": 33,
+        "veiculo": 188270,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 5260.4
+    },
+    {
+        "cliente": "Cliente_536",
+        "idade": 31,
+        "veiculo": 159892,
+        "sinistros": 2,
+        "tempo_habilitacao": 31,
+        "premio": 5162.84
+    },
+    {
+        "cliente": "Cliente_537",
+        "idade": 29,
+        "veiculo": 224615,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 5427.3
+    },
+    {
+        "cliente": "Cliente_538",
+        "idade": 68,
+        "veiculo": 61786,
+        "sinistros": 2,
+        "tempo_habilitacao": 21,
+        "premio": 3755.72
+    },
+    {
+        "cliente": "Cliente_539",
+        "idade": 40,
+        "veiculo": 246006,
+        "sinistros": 0,
+        "tempo_habilitacao": 31,
+        "premio": 6020.12
+    },
+    {
+        "cliente": "Cliente_540",
+        "idade": 32,
+        "veiculo": 250876,
+        "sinistros": 2,
+        "tempo_habilitacao": 19,
+        "premio": 6997.52
+    },
+    {
+        "cliente": "Cliente_541",
+        "idade": 45,
+        "veiculo": 57265,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 2820.3
+    },
+    {
+        "cliente": "Cliente_542",
+        "idade": 51,
+        "veiculo": 269321,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 7151.42
+    },
+    {
+        "cliente": "Cliente_543",
+        "idade": 19,
+        "veiculo": 86150,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 3008.0
+    },
+    {
+        "cliente": "Cliente_544",
+        "idade": 49,
+        "veiculo": 107312,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 3881.24
+    },
+    {
+        "cliente": "Cliente_545",
+        "idade": 40,
+        "veiculo": 109613,
+        "sinistros": 0,
+        "tempo_habilitacao": 2,
+        "premio": 3292.26
+    },
+    {
+        "cliente": "Cliente_546",
+        "idade": 39,
+        "veiculo": 141826,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 4421.52
+    },
+    {
+        "cliente": "Cliente_547",
+        "idade": 68,
+        "veiculo": 55435,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 3128.7
+    },
+    {
+        "cliente": "Cliente_548",
+        "idade": 42,
+        "veiculo": 230017,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 6230.34
+    },
+    {
+        "cliente": "Cliente_549",
+        "idade": 75,
+        "veiculo": 154055,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 4706.1
+    },
+    {
+        "cliente": "Cliente_550",
+        "idade": 79,
+        "veiculo": 171734,
+        "sinistros": 0,
+        "tempo_habilitacao": 16,
+        "premio": 5119.68
+    },
+    {
+        "cliente": "Cliente_551",
+        "idade": 78,
+        "veiculo": 229259,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 6755.18
+    },
+    {
+        "cliente": "Cliente_552",
+        "idade": 39,
+        "veiculo": 192070,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 5426.4
+    },
+    {
+        "cliente": "Cliente_553",
+        "idade": 75,
+        "veiculo": 114071,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 4406.42
+    },
+    {
+        "cliente": "Cliente_554",
+        "idade": 75,
+        "veiculo": 288784,
+        "sinistros": 2,
+        "tempo_habilitacao": 31,
+        "premio": 8400.68
+    },
+    {
+        "cliente": "Cliente_555",
+        "idade": 39,
+        "veiculo": 166389,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 4912.78
+    },
+    {
+        "cliente": "Cliente_556",
+        "idade": 66,
+        "veiculo": 135608,
+        "sinistros": 4,
+        "tempo_habilitacao": 24,
+        "premio": 6202.16
+    },
+    {
+        "cliente": "Cliente_557",
+        "idade": 69,
+        "veiculo": 289708,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 7329.16
+    },
+    {
+        "cliente": "Cliente_558",
+        "idade": 59,
+        "veiculo": 178417,
+        "sinistros": 2,
+        "tempo_habilitacao": 11,
+        "premio": 5953.34
+    },
+    {
+        "cliente": "Cliente_559",
+        "idade": 23,
+        "veiculo": 133824,
+        "sinistros": 0,
+        "tempo_habilitacao": 21,
+        "premio": 3521.48
+    },
+    {
+        "cliente": "Cliente_560",
+        "idade": 32,
+        "veiculo": 274444,
+        "sinistros": 0,
+        "tempo_habilitacao": 4,
+        "premio": 6468.88
+    },
+    {
+        "cliente": "Cliente_561",
+        "idade": 71,
+        "veiculo": 99273,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 3550.46
+    },
+    {
+        "cliente": "Cliente_562",
+        "idade": 60,
+        "veiculo": 231837,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 7036.74
+    },
+    {
+        "cliente": "Cliente_563",
+        "idade": 77,
+        "veiculo": 130017,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 4755.34
+    },
+    {
+        "cliente": "Cliente_564",
+        "idade": 54,
+        "veiculo": 143618,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 4182.36
+    },
+    {
+        "cliente": "Cliente_565",
+        "idade": 50,
+        "veiculo": 145341,
+        "sinistros": 3,
+        "tempo_habilitacao": 31,
+        "premio": 5656.82
+    },
+    {
+        "cliente": "Cliente_566",
+        "idade": 25,
+        "veiculo": 226604,
+        "sinistros": 3,
+        "tempo_habilitacao": 17,
+        "premio": 6907.08
+    },
+    {
+        "cliente": "Cliente_567",
+        "idade": 70,
+        "veiculo": 47788,
+        "sinistros": 1,
+        "tempo_habilitacao": 33,
+        "premio": 3005.76
+    },
+    {
+        "cliente": "Cliente_568",
+        "idade": 77,
+        "veiculo": 246577,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 6586.54
+    },
+    {
+        "cliente": "Cliente_569",
+        "idade": 61,
+        "veiculo": 59974,
+        "sinistros": 0,
+        "tempo_habilitacao": 28,
+        "premio": 2614.48
+    },
+    {
+        "cliente": "Cliente_570",
+        "idade": 61,
+        "veiculo": 36371,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 2142.42
+    },
+    {
+        "cliente": "Cliente_571",
+        "idade": 22,
+        "veiculo": 202256,
+        "sinistros": 2,
+        "tempo_habilitacao": 1,
+        "premio": 5875.12
+    },
+    {
+        "cliente": "Cliente_572",
+        "idade": 56,
+        "veiculo": 93972,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 3219.44
+    },
+    {
+        "cliente": "Cliente_573",
+        "idade": 21,
+        "veiculo": 213259,
+        "sinistros": 6,
+        "tempo_habilitacao": 28,
+        "premio": 8080.18
+    },
+    {
+        "cliente": "Cliente_574",
+        "idade": 23,
+        "veiculo": 295128,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 7247.56
+    },
+    {
+        "cliente": "Cliente_575",
+        "idade": 62,
+        "veiculo": 105431,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 3538.62
+    },
+    {
+        "cliente": "Cliente_576",
+        "idade": 49,
+        "veiculo": 125373,
+        "sinistros": 0,
+        "tempo_habilitacao": 2,
+        "premio": 3742.46
+    },
+    {
+        "cliente": "Cliente_577",
+        "idade": 69,
+        "veiculo": 201144,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 6557.88
+    },
+    {
+        "cliente": "Cliente_578",
+        "idade": 47,
+        "veiculo": 270195,
+        "sinistros": 0,
+        "tempo_habilitacao": 24,
+        "premio": 6608.9
+    },
+    {
+        "cliente": "Cliente_579",
+        "idade": 64,
+        "veiculo": 163748,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 5734.96
+    },
+    {
+        "cliente": "Cliente_580",
+        "idade": 52,
+        "veiculo": 52733,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 2834.66
+    },
+    {
+        "cliente": "Cliente_581",
+        "idade": 72,
+        "veiculo": 236752,
+        "sinistros": 2,
+        "tempo_habilitacao": 19,
+        "premio": 7315.04
+    },
+    {
+        "cliente": "Cliente_582",
+        "idade": 57,
+        "veiculo": 22050,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 2796.0
+    },
+    {
+        "cliente": "Cliente_583",
+        "idade": 69,
+        "veiculo": 129996,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 4134.92
+    },
+    {
+        "cliente": "Cliente_584",
+        "idade": 33,
+        "veiculo": 53933,
+        "sinistros": 0,
+        "tempo_habilitacao": 40,
+        "premio": 2073.66
+    },
+    {
+        "cliente": "Cliente_585",
+        "idade": 30,
+        "veiculo": 44951,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 1849.02
+    },
+    {
+        "cliente": "Cliente_586",
+        "idade": 67,
+        "veiculo": 52413,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 3053.26
+    },
+    {
+        "cliente": "Cliente_587",
+        "idade": 77,
+        "veiculo": 185873,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 5372.46
+    },
+    {
+        "cliente": "Cliente_588",
+        "idade": 59,
+        "veiculo": 206691,
+        "sinistros": 2,
+        "tempo_habilitacao": 3,
+        "premio": 6518.82
+    },
+    {
+        "cliente": "Cliente_589",
+        "idade": 47,
+        "veiculo": 208847,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 6381.94
+    },
+    {
+        "cliente": "Cliente_590",
+        "idade": 36,
+        "veiculo": 241888,
+        "sinistros": 0,
+        "tempo_habilitacao": 3,
+        "premio": 5877.76
+    },
+    {
+        "cliente": "Cliente_591",
+        "idade": 34,
+        "veiculo": 281044,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 7630.88
+    },
+    {
+        "cliente": "Cliente_592",
+        "idade": 73,
+        "veiculo": 241165,
+        "sinistros": 1,
+        "tempo_habilitacao": 27,
+        "premio": 6918.3
+    },
+    {
+        "cliente": "Cliente_593",
+        "idade": 36,
+        "veiculo": 263662,
+        "sinistros": 0,
+        "tempo_habilitacao": 49,
+        "premio": 6313.24
+    },
+    {
+        "cliente": "Cliente_594",
+        "idade": 45,
+        "veiculo": 186472,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 5404.44
+    },
+    {
+        "cliente": "Cliente_595",
+        "idade": 75,
+        "veiculo": 231760,
+        "sinistros": 0,
+        "tempo_habilitacao": 49,
+        "premio": 6260.2
+    },
+    {
+        "cliente": "Cliente_596",
+        "idade": 72,
+        "veiculo": 142744,
+        "sinistros": 4,
+        "tempo_habilitacao": 16,
+        "premio": 6434.88
+    },
+    {
+        "cliente": "Cliente_597",
+        "idade": 43,
+        "veiculo": 225763,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 6160.26
+    },
+    {
+        "cliente": "Cliente_598",
+        "idade": 54,
+        "veiculo": 63001,
+        "sinistros": 5,
+        "tempo_habilitacao": 30,
+        "premio": 5070.02
+    },
+    {
+        "cliente": "Cliente_599",
+        "idade": 43,
+        "veiculo": 87364,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 3392.28
+    },
+    {
+        "cliente": "Cliente_600",
+        "idade": 70,
+        "veiculo": 258506,
+        "sinistros": 0,
+        "tempo_habilitacao": 38,
+        "premio": 6720.12
+    },
+    {
+        "cliente": "Cliente_601",
+        "idade": 79,
+        "veiculo": 248731,
+        "sinistros": 2,
+        "tempo_habilitacao": 28,
+        "premio": 7659.62
+    },
+    {
+        "cliente": "Cliente_602",
+        "idade": 40,
+        "veiculo": 151878,
+        "sinistros": 6,
+        "tempo_habilitacao": 25,
+        "premio": 7137.56
+    },
+    {
+        "cliente": "Cliente_603",
+        "idade": 26,
+        "veiculo": 207710,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 5044.2
+    },
+    {
+        "cliente": "Cliente_604",
+        "idade": 29,
+        "veiculo": 148301,
+        "sinistros": 2,
+        "tempo_habilitacao": 10,
+        "premio": 4901.02
+    },
+    {
+        "cliente": "Cliente_605",
+        "idade": 70,
+        "veiculo": 180829,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 6166.58
+    },
+    {
+        "cliente": "Cliente_606",
+        "idade": 18,
+        "veiculo": 54636,
+        "sinistros": 2,
+        "tempo_habilitacao": 40,
+        "premio": 2862.72
+    },
+    {
+        "cliente": "Cliente_607",
+        "idade": 75,
+        "veiculo": 231169,
+        "sinistros": 0,
+        "tempo_habilitacao": 33,
+        "premio": 6248.38
+    },
+    {
+        "cliente": "Cliente_608",
+        "idade": 75,
+        "veiculo": 199352,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 5612.04
+    },
+    {
+        "cliente": "Cliente_609",
+        "idade": 18,
+        "veiculo": 213283,
+        "sinistros": 2,
+        "tempo_habilitacao": 41,
+        "premio": 6035.66
+    },
+    {
+        "cliente": "Cliente_610",
+        "idade": 64,
+        "veiculo": 265596,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 7271.92
+    },
+    {
+        "cliente": "Cliente_611",
+        "idade": 51,
+        "veiculo": 81665,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 3398.3
+    },
+    {
+        "cliente": "Cliente_612",
+        "idade": 49,
+        "veiculo": 266584,
+        "sinistros": 1,
+        "tempo_habilitacao": 37,
+        "premio": 7066.68
+    },
+    {
+        "cliente": "Cliente_613",
+        "idade": 79,
+        "veiculo": 136953,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 4924.06
+    },
+    {
+        "cliente": "Cliente_614",
+        "idade": 71,
+        "veiculo": 178448,
+        "sinistros": 2,
+        "tempo_habilitacao": 45,
+        "premio": 6133.96
+    },
+    {
+        "cliente": "Cliente_615",
+        "idade": 65,
+        "veiculo": 206626,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 5607.52
+    },
+    {
+        "cliente": "Cliente_616",
+        "idade": 42,
+        "veiculo": 165271,
+        "sinistros": 3,
+        "tempo_habilitacao": 20,
+        "premio": 5935.42
+    },
+    {
+        "cliente": "Cliente_617",
+        "idade": 57,
+        "veiculo": 138533,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 4625.66
+    },
+    {
+        "cliente": "Cliente_618",
+        "idade": 62,
+        "veiculo": 93781,
+        "sinistros": 1,
+        "tempo_habilitacao": 27,
+        "premio": 3805.62
+    },
+    {
+        "cliente": "Cliente_619",
+        "idade": 70,
+        "veiculo": 86262,
+        "sinistros": 3,
+        "tempo_habilitacao": 41,
+        "premio": 4775.24
+    },
+    {
+        "cliente": "Cliente_620",
+        "idade": 18,
+        "veiculo": 96898,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 3207.96
+    },
+    {
+        "cliente": "Cliente_621",
+        "idade": 33,
+        "veiculo": 169369,
+        "sinistros": 1,
+        "tempo_habilitacao": 34,
+        "premio": 4882.38
+    },
+    {
+        "cliente": "Cliente_622",
+        "idade": 78,
+        "veiculo": 50448,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 3178.96
+    },
+    {
+        "cliente": "Cliente_623",
+        "idade": 56,
+        "veiculo": 27657,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 1893.14
+    },
+    {
+        "cliente": "Cliente_624",
+        "idade": 22,
+        "veiculo": 276689,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 6863.78
+    },
+    {
+        "cliente": "Cliente_625",
+        "idade": 39,
+        "veiculo": 179903,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 5183.06
+    },
+    {
+        "cliente": "Cliente_626",
+        "idade": 46,
+        "veiculo": 27906,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 1748.12
+    },
+    {
+        "cliente": "Cliente_627",
+        "idade": 72,
+        "veiculo": 74028,
+        "sinistros": 0,
+        "tempo_habilitacao": 40,
+        "premio": 3060.56
+    },
+    {
+        "cliente": "Cliente_628",
+        "idade": 20,
+        "veiculo": 289431,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 6588.62
+    },
+    {
+        "cliente": "Cliente_629",
+        "idade": 29,
+        "veiculo": 210792,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 5650.84
+    },
+    {
+        "cliente": "Cliente_630",
+        "idade": 43,
+        "veiculo": 122979,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 4604.58
+    },
+    {
+        "cliente": "Cliente_631",
+        "idade": 33,
+        "veiculo": 54701,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 2589.02
+    },
+    {
+        "cliente": "Cliente_632",
+        "idade": 68,
+        "veiculo": 103300,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 4086.0
+    },
+    {
+        "cliente": "Cliente_633",
+        "idade": 54,
+        "veiculo": 261249,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 7534.98
+    },
+    {
+        "cliente": "Cliente_634",
+        "idade": 39,
+        "veiculo": 168746,
+        "sinistros": 2,
+        "tempo_habilitacao": 34,
+        "premio": 5459.92
+    },
+    {
+        "cliente": "Cliente_635",
+        "idade": 74,
+        "veiculo": 103560,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 4181.2
+    },
+    {
+        "cliente": "Cliente_636",
+        "idade": 46,
+        "veiculo": 262615,
+        "sinistros": 0,
+        "tempo_habilitacao": 20,
+        "premio": 6442.3
+    },
+    {
+        "cliente": "Cliente_637",
+        "idade": 31,
+        "veiculo": 63642,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 2737.84
+    },
+    {
+        "cliente": "Cliente_638",
+        "idade": 45,
+        "veiculo": 299746,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 7669.92
+    },
+    {
+        "cliente": "Cliente_639",
+        "idade": 22,
+        "veiculo": 108801,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 3006.02
+    },
+    {
+        "cliente": "Cliente_640",
+        "idade": 64,
+        "veiculo": 114377,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 3747.54
+    },
+    {
+        "cliente": "Cliente_641",
+        "idade": 66,
+        "veiculo": 101121,
+        "sinistros": 0,
+        "tempo_habilitacao": 24,
+        "premio": 3512.42
+    },
+    {
+        "cliente": "Cliente_642",
+        "idade": 47,
+        "veiculo": 45559,
+        "sinistros": 2,
+        "tempo_habilitacao": 27,
+        "premio": 3116.18
+    },
+    {
+        "cliente": "Cliente_643",
+        "idade": 63,
+        "veiculo": 53742,
+        "sinistros": 2,
+        "tempo_habilitacao": 2,
+        "premio": 3519.84
+    },
+    {
+        "cliente": "Cliente_644",
+        "idade": 79,
+        "veiculo": 172826,
+        "sinistros": 3,
+        "tempo_habilitacao": 31,
+        "premio": 6641.52
+    },
+    {
+        "cliente": "Cliente_645",
+        "idade": 69,
+        "veiculo": 155044,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 5635.88
+    },
+    {
+        "cliente": "Cliente_646",
+        "idade": 22,
+        "veiculo": 132217,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 3974.34
+    },
+    {
+        "cliente": "Cliente_647",
+        "idade": 29,
+        "veiculo": 61873,
+        "sinistros": 0,
+        "tempo_habilitacao": 29,
+        "premio": 2172.46
+    },
+    {
+        "cliente": "Cliente_648",
+        "idade": 33,
+        "veiculo": 154092,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 4576.84
+    },
+    {
+        "cliente": "Cliente_649",
+        "idade": 43,
+        "veiculo": 106988,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 3784.76
+    },
+    {
+        "cliente": "Cliente_650",
+        "idade": 43,
+        "veiculo": 65648,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 2457.96
+    },
+    {
+        "cliente": "Cliente_651",
+        "idade": 65,
+        "veiculo": 145991,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 4894.82
+    },
+    {
+        "cliente": "Cliente_652",
+        "idade": 38,
+        "veiculo": 22396,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 2017.92
+    },
+    {
+        "cliente": "Cliente_653",
+        "idade": 56,
+        "veiculo": 104082,
+        "sinistros": 0,
+        "tempo_habilitacao": 39,
+        "premio": 3421.64
+    },
+    {
+        "cliente": "Cliente_654",
+        "idade": 53,
+        "veiculo": 148322,
+        "sinistros": 0,
+        "tempo_habilitacao": 24,
+        "premio": 4261.44
+    },
+    {
+        "cliente": "Cliente_655",
+        "idade": 50,
+        "veiculo": 152663,
+        "sinistros": 2,
+        "tempo_habilitacao": 21,
+        "premio": 5303.26
+    },
+    {
+        "cliente": "Cliente_656",
+        "idade": 79,
+        "veiculo": 31303,
+        "sinistros": 3,
+        "tempo_habilitacao": 10,
+        "premio": 3811.06
+    },
+    {
+        "cliente": "Cliente_657",
+        "idade": 47,
+        "veiculo": 181633,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 5337.66
+    },
+    {
+        "cliente": "Cliente_658",
+        "idade": 54,
+        "veiculo": 269690,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 7703.8
+    },
+    {
+        "cliente": "Cliente_659",
+        "idade": 40,
+        "veiculo": 279820,
+        "sinistros": 2,
+        "tempo_habilitacao": 37,
+        "premio": 7696.4
+    },
+    {
+        "cliente": "Cliente_660",
+        "idade": 75,
+        "veiculo": 119616,
+        "sinistros": 2,
+        "tempo_habilitacao": 18,
+        "premio": 5017.32
+    },
+    {
+        "cliente": "Cliente_661",
+        "idade": 27,
+        "veiculo": 106231,
+        "sinistros": 2,
+        "tempo_habilitacao": 24,
+        "premio": 4029.62
+    },
+    {
+        "cliente": "Cliente_662",
+        "idade": 71,
+        "veiculo": 289458,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 8354.16
+    },
+    {
+        "cliente": "Cliente_663",
+        "idade": 22,
+        "veiculo": 39623,
+        "sinistros": 3,
+        "tempo_habilitacao": 34,
+        "premio": 3122.46
+    },
+    {
+        "cliente": "Cliente_664",
+        "idade": 53,
+        "veiculo": 218747,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 5669.94
+    },
+    {
+        "cliente": "Cliente_665",
+        "idade": 51,
+        "veiculo": 125228,
+        "sinistros": 1,
+        "tempo_habilitacao": 22,
+        "premio": 4269.56
+    },
+    {
+        "cliente": "Cliente_666",
+        "idade": 69,
+        "veiculo": 202828,
+        "sinistros": 2,
+        "tempo_habilitacao": 6,
+        "premio": 6591.56
+    },
+    {
+        "cliente": "Cliente_667",
+        "idade": 48,
+        "veiculo": 177364,
+        "sinistros": 1,
+        "tempo_habilitacao": 36,
+        "premio": 5267.28
+    },
+    {
+        "cliente": "Cliente_668",
+        "idade": 27,
+        "veiculo": 89274,
+        "sinistros": 2,
+        "tempo_habilitacao": 45,
+        "premio": 3690.48
+    },
+    {
+        "cliente": "Cliente_669",
+        "idade": 75,
+        "veiculo": 153541,
+        "sinistros": 2,
+        "tempo_habilitacao": 36,
+        "premio": 5695.82
+    },
+    {
+        "cliente": "Cliente_670",
+        "idade": 36,
+        "veiculo": 73947,
+        "sinistros": 4,
+        "tempo_habilitacao": 22,
+        "premio": 4518.94
+    },
+    {
+        "cliente": "Cliente_671",
+        "idade": 75,
+        "veiculo": 173606,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 5597.12
+    },
+    {
+        "cliente": "Cliente_672",
+        "idade": 49,
+        "veiculo": 214692,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 6028.84
+    },
+    {
+        "cliente": "Cliente_673",
+        "idade": 18,
+        "veiculo": 68874,
+        "sinistros": 4,
+        "tempo_habilitacao": 36,
+        "premio": 4147.48
+    },
+    {
+        "cliente": "Cliente_674",
+        "idade": 73,
+        "veiculo": 69708,
+        "sinistros": 2,
+        "tempo_habilitacao": 25,
+        "premio": 3989.16
+    },
+    {
+        "cliente": "Cliente_675",
+        "idade": 22,
+        "veiculo": 94553,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 2721.06
+    },
+    {
+        "cliente": "Cliente_676",
+        "idade": 62,
+        "veiculo": 88344,
+        "sinistros": 2,
+        "tempo_habilitacao": 33,
+        "premio": 4196.88
+    },
+    {
+        "cliente": "Cliente_677",
+        "idade": 21,
+        "veiculo": 205374,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 4922.48
+    },
+    {
+        "cliente": "Cliente_678",
+        "idade": 33,
+        "veiculo": 67638,
+        "sinistros": 1,
+        "tempo_habilitacao": 36,
+        "premio": 2847.76
+    },
+    {
+        "cliente": "Cliente_679",
+        "idade": 41,
+        "veiculo": 98249,
+        "sinistros": 2,
+        "tempo_habilitacao": 20,
+        "premio": 4079.98
+    },
+    {
+        "cliente": "Cliente_680",
+        "idade": 33,
+        "veiculo": 22719,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 1449.38
+    },
+    {
+        "cliente": "Cliente_681",
+        "idade": 72,
+        "veiculo": 173962,
+        "sinistros": 4,
+        "tempo_habilitacao": 38,
+        "premio": 7059.24
+    },
+    {
+        "cliente": "Cliente_682",
+        "idade": 19,
+        "veiculo": 62534,
+        "sinistros": 3,
+        "tempo_habilitacao": 3,
+        "premio": 3535.68
+    },
+    {
+        "cliente": "Cliente_683",
+        "idade": 66,
+        "veiculo": 112241,
+        "sinistros": 2,
+        "tempo_habilitacao": 23,
+        "premio": 4734.82
+    },
+    {
+        "cliente": "Cliente_684",
+        "idade": 45,
+        "veiculo": 146209,
+        "sinistros": 0,
+        "tempo_habilitacao": 32,
+        "premio": 4099.18
+    },
+    {
+        "cliente": "Cliente_685",
+        "idade": 49,
+        "veiculo": 209004,
+        "sinistros": 1,
+        "tempo_habilitacao": 45,
+        "premio": 5915.08
+    },
+    {
+        "cliente": "Cliente_686",
+        "idade": 44,
+        "veiculo": 112124,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 3902.48
+    },
+    {
+        "cliente": "Cliente_687",
+        "idade": 37,
+        "veiculo": 111659,
+        "sinistros": 3,
+        "tempo_habilitacao": 5,
+        "premio": 4788.18
+    },
+    {
+        "cliente": "Cliente_688",
+        "idade": 41,
+        "veiculo": 184134,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 5797.68
+    },
+    {
+        "cliente": "Cliente_689",
+        "idade": 29,
+        "veiculo": 95713,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 3349.26
+    },
+    {
+        "cliente": "Cliente_690",
+        "idade": 67,
+        "veiculo": 238335,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 6771.7
+    },
+    {
+        "cliente": "Cliente_691",
+        "idade": 52,
+        "veiculo": 95418,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 3688.36
+    },
+    {
+        "cliente": "Cliente_692",
+        "idade": 77,
+        "veiculo": 148232,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 5119.64
+    },
+    {
+        "cliente": "Cliente_693",
+        "idade": 50,
+        "veiculo": 183038,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 5410.76
+    },
+    {
+        "cliente": "Cliente_694",
+        "idade": 50,
+        "veiculo": 188383,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 5517.66
+    },
+    {
+        "cliente": "Cliente_695",
+        "idade": 78,
+        "veiculo": 278722,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 7244.44
+    },
+    {
+        "cliente": "Cliente_696",
+        "idade": 68,
+        "veiculo": 152079,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 5061.58
+    },
+    {
+        "cliente": "Cliente_697",
+        "idade": 60,
+        "veiculo": 222053,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 6341.06
+    },
+    {
+        "cliente": "Cliente_698",
+        "idade": 54,
+        "veiculo": 96242,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 3734.84
+    },
+    {
+        "cliente": "Cliente_699",
+        "idade": 29,
+        "veiculo": 198589,
+        "sinistros": 2,
+        "tempo_habilitacao": 45,
+        "premio": 5906.78
+    },
+    {
+        "cliente": "Cliente_700",
+        "idade": 20,
+        "veiculo": 49257,
+        "sinistros": 2,
+        "tempo_habilitacao": 23,
+        "premio": 2785.14
+    },
+    {
+        "cliente": "Cliente_701",
+        "idade": 18,
+        "veiculo": 164353,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 5057.06
+    },
+    {
+        "cliente": "Cliente_702",
+        "idade": 50,
+        "veiculo": 283579,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 6921.58
+    },
+    {
+        "cliente": "Cliente_703",
+        "idade": 57,
+        "veiculo": 249947,
+        "sinistros": 0,
+        "tempo_habilitacao": 46,
+        "premio": 6353.94
+    },
+    {
+        "cliente": "Cliente_704",
+        "idade": 27,
+        "veiculo": 251758,
+        "sinistros": 2,
+        "tempo_habilitacao": 32,
+        "premio": 6940.16
+    },
+    {
+        "cliente": "Cliente_705",
+        "idade": 60,
+        "veiculo": 111357,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 4127.14
+    },
+    {
+        "cliente": "Cliente_706",
+        "idade": 61,
+        "veiculo": 177732,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 5469.64
+    },
+    {
+        "cliente": "Cliente_707",
+        "idade": 46,
+        "veiculo": 223667,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 6163.34
+    },
+    {
+        "cliente": "Cliente_708",
+        "idade": 30,
+        "veiculo": 103807,
+        "sinistros": 1,
+        "tempo_habilitacao": 41,
+        "premio": 3526.14
+    },
+    {
+        "cliente": "Cliente_709",
+        "idade": 29,
+        "veiculo": 158563,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 4606.26
+    },
+    {
+        "cliente": "Cliente_710",
+        "idade": 48,
+        "veiculo": 278778,
+        "sinistros": 0,
+        "tempo_habilitacao": 44,
+        "premio": 6795.56
+    },
+    {
+        "cliente": "Cliente_711",
+        "idade": 63,
+        "veiculo": 201264,
+        "sinistros": 0,
+        "tempo_habilitacao": 34,
+        "premio": 5470.28
+    },
+    {
+        "cliente": "Cliente_712",
+        "idade": 19,
+        "veiculo": 93609,
+        "sinistros": 1,
+        "tempo_habilitacao": 5,
+        "premio": 3157.18
+    },
+    {
+        "cliente": "Cliente_713",
+        "idade": 78,
+        "veiculo": 291221,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 7494.42
+    },
+    {
+        "cliente": "Cliente_714",
+        "idade": 68,
+        "veiculo": 268512,
+        "sinistros": 3,
+        "tempo_habilitacao": 27,
+        "premio": 8390.24
+    },
+    {
+        "cliente": "Cliente_715",
+        "idade": 67,
+        "veiculo": 273973,
+        "sinistros": 0,
+        "tempo_habilitacao": 23,
+        "premio": 6984.46
+    },
+    {
+        "cliente": "Cliente_716",
+        "idade": 52,
+        "veiculo": 174893,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 5277.86
+    },
+    {
+        "cliente": "Cliente_717",
+        "idade": 40,
+        "veiculo": 135374,
+        "sinistros": 0,
+        "tempo_habilitacao": 14,
+        "premio": 3807.48
+    },
+    {
+        "cliente": "Cliente_718",
+        "idade": 34,
+        "veiculo": 44860,
+        "sinistros": 2,
+        "tempo_habilitacao": 15,
+        "premio": 2907.2
+    },
+    {
+        "cliente": "Cliente_719",
+        "idade": 43,
+        "veiculo": 172267,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 4590.34
+    },
+    {
+        "cliente": "Cliente_720",
+        "idade": 25,
+        "veiculo": 97475,
+        "sinistros": 0,
+        "tempo_habilitacao": 33,
+        "premio": 2824.5
+    },
+    {
+        "cliente": "Cliente_721",
+        "idade": 46,
+        "veiculo": 172499,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 5139.98
+    },
+    {
+        "cliente": "Cliente_722",
+        "idade": 43,
+        "veiculo": 238118,
+        "sinistros": 2,
+        "tempo_habilitacao": 35,
+        "premio": 6907.36
+    },
+    {
+        "cliente": "Cliente_723",
+        "idade": 27,
+        "veiculo": 143786,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 4280.72
+    },
+    {
+        "cliente": "Cliente_724",
+        "idade": 43,
+        "veiculo": 27813,
+        "sinistros": 3,
+        "tempo_habilitacao": 28,
+        "premio": 3201.26
+    },
+    {
+        "cliente": "Cliente_725",
+        "idade": 79,
+        "veiculo": 51598,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 2716.96
+    },
+    {
+        "cliente": "Cliente_726",
+        "idade": 51,
+        "veiculo": 277951,
+        "sinistros": 3,
+        "tempo_habilitacao": 46,
+        "premio": 8324.02
+    },
+    {
+        "cliente": "Cliente_727",
+        "idade": 68,
+        "veiculo": 113106,
+        "sinistros": 2,
+        "tempo_habilitacao": 23,
+        "premio": 4782.12
+    },
+    {
+        "cliente": "Cliente_728",
+        "idade": 58,
+        "veiculo": 247286,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 6815.72
+    },
+    {
+        "cliente": "Cliente_729",
+        "idade": 24,
+        "veiculo": 31745,
+        "sinistros": 1,
+        "tempo_habilitacao": 40,
+        "premio": 1994.9
+    },
+    {
+        "cliente": "Cliente_730",
+        "idade": 21,
+        "veiculo": 164097,
+        "sinistros": 2,
+        "tempo_habilitacao": 13,
+        "premio": 5096.94
+    },
+    {
+        "cliente": "Cliente_731",
+        "idade": 75,
+        "veiculo": 252732,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 7179.64
+    },
+    {
+        "cliente": "Cliente_732",
+        "idade": 70,
+        "veiculo": 165360,
+        "sinistros": 2,
+        "tempo_habilitacao": 35,
+        "premio": 5857.2
+    },
+    {
+        "cliente": "Cliente_733",
+        "idade": 67,
+        "veiculo": 109186,
+        "sinistros": 0,
+        "tempo_habilitacao": 5,
+        "premio": 3688.72
+    },
+    {
+        "cliente": "Cliente_734",
+        "idade": 62,
+        "veiculo": 233030,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 6590.6
+    },
+    {
+        "cliente": "Cliente_735",
+        "idade": 28,
+        "veiculo": 219950,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 6319.0
+    },
+    {
+        "cliente": "Cliente_736",
+        "idade": 46,
+        "veiculo": 61846,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 2426.92
+    },
+    {
+        "cliente": "Cliente_737",
+        "idade": 73,
+        "veiculo": 168554,
+        "sinistros": 2,
+        "tempo_habilitacao": 25,
+        "premio": 5966.08
+    },
+    {
+        "cliente": "Cliente_738",
+        "idade": 53,
+        "veiculo": 72930,
+        "sinistros": 2,
+        "tempo_habilitacao": 31,
+        "premio": 3753.6
+    },
+    {
+        "cliente": "Cliente_739",
+        "idade": 42,
+        "veiculo": 268656,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 6503.12
+    },
+    {
+        "cliente": "Cliente_740",
+        "idade": 38,
+        "veiculo": 264459,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 6859.18
+    },
+    {
+        "cliente": "Cliente_741",
+        "idade": 78,
+        "veiculo": 244695,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 6563.9
+    },
+    {
+        "cliente": "Cliente_742",
+        "idade": 74,
+        "veiculo": 73268,
+        "sinistros": 2,
+        "tempo_habilitacao": 5,
+        "premio": 4075.36
+    },
+    {
+        "cliente": "Cliente_743",
+        "idade": 53,
+        "veiculo": 232943,
+        "sinistros": 0,
+        "tempo_habilitacao": 27,
+        "premio": 5953.86
+    },
+    {
+        "cliente": "Cliente_744",
+        "idade": 27,
+        "veiculo": 278916,
+        "sinistros": 0,
+        "tempo_habilitacao": 25,
+        "premio": 6483.32
+    },
+    {
+        "cliente": "Cliente_745",
+        "idade": 54,
+        "veiculo": 204403,
+        "sinistros": 0,
+        "tempo_habilitacao": 8,
+        "premio": 5398.06
+    },
+    {
+        "cliente": "Cliente_746",
+        "idade": 26,
+        "veiculo": 68901,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 2268.02
+    },
+    {
+        "cliente": "Cliente_747",
+        "idade": 41,
+        "veiculo": 214488,
+        "sinistros": 0,
+        "tempo_habilitacao": 20,
+        "premio": 5404.76
+    },
+    {
+        "cliente": "Cliente_748",
+        "idade": 52,
+        "veiculo": 183268,
+        "sinistros": 2,
+        "tempo_habilitacao": 44,
+        "premio": 5945.36
+    },
+    {
+        "cliente": "Cliente_749",
+        "idade": 66,
+        "veiculo": 287770,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 7745.4
+    },
+    {
+        "cliente": "Cliente_750",
+        "idade": 52,
+        "veiculo": 158496,
+        "sinistros": 5,
+        "tempo_habilitacao": 32,
+        "premio": 6949.92
+    },
+    {
+        "cliente": "Cliente_751",
+        "idade": 65,
+        "veiculo": 295001,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 7375.02
+    },
+    {
+        "cliente": "Cliente_752",
+        "idade": 53,
+        "veiculo": 261531,
+        "sinistros": 3,
+        "tempo_habilitacao": 39,
+        "premio": 8025.62
+    },
+    {
+        "cliente": "Cliente_753",
+        "idade": 35,
+        "veiculo": 266693,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 6358.86
+    },
+    {
+        "cliente": "Cliente_754",
+        "idade": 66,
+        "veiculo": 199362,
+        "sinistros": 2,
+        "tempo_habilitacao": 24,
+        "premio": 6477.24
+    },
+    {
+        "cliente": "Cliente_755",
+        "idade": 56,
+        "veiculo": 46431,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 2768.62
+    },
+    {
+        "cliente": "Cliente_756",
+        "idade": 49,
+        "veiculo": 258360,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 7402.2
+    },
+    {
+        "cliente": "Cliente_757",
+        "idade": 41,
+        "veiculo": 46385,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 3042.7
+    },
+    {
+        "cliente": "Cliente_758",
+        "idade": 40,
+        "veiculo": 105530,
+        "sinistros": 0,
+        "tempo_habilitacao": 16,
+        "premio": 3210.6
+    },
+    {
+        "cliente": "Cliente_759",
+        "idade": 79,
+        "veiculo": 250983,
+        "sinistros": 2,
+        "tempo_habilitacao": 35,
+        "premio": 7704.66
+    },
+    {
+        "cliente": "Cliente_760",
+        "idade": 49,
+        "veiculo": 225390,
+        "sinistros": 2,
+        "tempo_habilitacao": 20,
+        "premio": 6742.8
+    },
+    {
+        "cliente": "Cliente_761",
+        "idade": 54,
+        "veiculo": 263373,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 7077.46
+    },
+    {
+        "cliente": "Cliente_762",
+        "idade": 29,
+        "veiculo": 181779,
+        "sinistros": 1,
+        "tempo_habilitacao": 3,
+        "premio": 5070.58
+    },
+    {
+        "cliente": "Cliente_763",
+        "idade": 66,
+        "veiculo": 190182,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 5293.64
+    },
+    {
+        "cliente": "Cliente_764",
+        "idade": 72,
+        "veiculo": 212860,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 6337.2
+    },
+    {
+        "cliente": "Cliente_765",
+        "idade": 30,
+        "veiculo": 102879,
+        "sinistros": 2,
+        "tempo_habilitacao": 1,
+        "premio": 4007.58
+    },
+    {
+        "cliente": "Cliente_766",
+        "idade": 40,
+        "veiculo": 258260,
+        "sinistros": 2,
+        "tempo_habilitacao": 17,
+        "premio": 7265.2
+    },
+    {
+        "cliente": "Cliente_767",
+        "idade": 42,
+        "veiculo": 166323,
+        "sinistros": 0,
+        "tempo_habilitacao": 2,
+        "premio": 4456.46
+    },
+    {
+        "cliente": "Cliente_768",
+        "idade": 52,
+        "veiculo": 142413,
+        "sinistros": 0,
+        "tempo_habilitacao": 29,
+        "premio": 4128.26
+    },
+    {
+        "cliente": "Cliente_769",
+        "idade": 58,
+        "veiculo": 282670,
+        "sinistros": 0,
+        "tempo_habilitacao": 20,
+        "premio": 7023.4
+    },
+    {
+        "cliente": "Cliente_770",
+        "idade": 47,
+        "veiculo": 67837,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 2561.74
+    },
+    {
+        "cliente": "Cliente_771",
+        "idade": 34,
+        "veiculo": 280550,
+        "sinistros": 0,
+        "tempo_habilitacao": 8,
+        "premio": 6621.0
+    },
+    {
+        "cliente": "Cliente_772",
+        "idade": 66,
+        "veiculo": 293680,
+        "sinistros": 4,
+        "tempo_habilitacao": 29,
+        "premio": 9363.6
+    },
+    {
+        "cliente": "Cliente_773",
+        "idade": 79,
+        "veiculo": 48541,
+        "sinistros": 0,
+        "tempo_habilitacao": 48,
+        "premio": 2655.82
+    },
+    {
+        "cliente": "Cliente_774",
+        "idade": 37,
+        "veiculo": 99083,
+        "sinistros": 1,
+        "tempo_habilitacao": 33,
+        "premio": 3536.66
+    },
+    {
+        "cliente": "Cliente_775",
+        "idade": 65,
+        "veiculo": 54531,
+        "sinistros": 1,
+        "tempo_habilitacao": 3,
+        "premio": 3065.62
+    },
+    {
+        "cliente": "Cliente_776",
+        "idade": 42,
+        "veiculo": 290856,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 7447.12
+    },
+    {
+        "cliente": "Cliente_777",
+        "idade": 39,
+        "veiculo": 94744,
+        "sinistros": 2,
+        "tempo_habilitacao": 5,
+        "premio": 3979.88
+    },
+    {
+        "cliente": "Cliente_778",
+        "idade": 30,
+        "veiculo": 272859,
+        "sinistros": 2,
+        "tempo_habilitacao": 27,
+        "premio": 7407.18
+    },
+    {
+        "cliente": "Cliente_779",
+        "idade": 76,
+        "veiculo": 149749,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 5134.98
+    },
+    {
+        "cliente": "Cliente_780",
+        "idade": 36,
+        "veiculo": 287253,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 7785.06
+    },
+    {
+        "cliente": "Cliente_781",
+        "idade": 66,
+        "veiculo": 251809,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 7026.18
+    },
+    {
+        "cliente": "Cliente_782",
+        "idade": 53,
+        "veiculo": 102503,
+        "sinistros": 1,
+        "tempo_habilitacao": 45,
+        "premio": 3845.06
+    },
+    {
+        "cliente": "Cliente_783",
+        "idade": 29,
+        "veiculo": 274346,
+        "sinistros": 5,
+        "tempo_habilitacao": 20,
+        "premio": 8921.92
+    },
+    {
+        "cliente": "Cliente_784",
+        "idade": 78,
+        "veiculo": 105708,
+        "sinistros": 1,
+        "tempo_habilitacao": 9,
+        "premio": 4284.16
+    },
+    {
+        "cliente": "Cliente_785",
+        "idade": 58,
+        "veiculo": 211184,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 6093.68
+    },
+    {
+        "cliente": "Cliente_786",
+        "idade": 36,
+        "veiculo": 122471,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 3989.42
+    },
+    {
+        "cliente": "Cliente_787",
+        "idade": 29,
+        "veiculo": 274225,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 6419.5
+    },
+    {
+        "cliente": "Cliente_788",
+        "idade": 26,
+        "veiculo": 177661,
+        "sinistros": 0,
+        "tempo_habilitacao": 38,
+        "premio": 4443.22
+    },
+    {
+        "cliente": "Cliente_789",
+        "idade": 24,
+        "veiculo": 181087,
+        "sinistros": 0,
+        "tempo_habilitacao": 27,
+        "premio": 4481.74
+    },
+    {
+        "cliente": "Cliente_790",
+        "idade": 45,
+        "veiculo": 180081,
+        "sinistros": 2,
+        "tempo_habilitacao": 45,
+        "premio": 5776.62
+    },
+    {
+        "cliente": "Cliente_791",
+        "idade": 31,
+        "veiculo": 213118,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 5227.36
+    },
+    {
+        "cliente": "Cliente_792",
+        "idade": 48,
+        "veiculo": 177215,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 4764.3
+    },
+    {
+        "cliente": "Cliente_793",
+        "idade": 69,
+        "veiculo": 26154,
+        "sinistros": 0,
+        "tempo_habilitacao": 13,
+        "premio": 2058.08
+    },
+    {
+        "cliente": "Cliente_794",
+        "idade": 36,
+        "veiculo": 172876,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 4497.52
+    },
+    {
+        "cliente": "Cliente_795",
+        "idade": 75,
+        "veiculo": 84288,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 3810.76
+    },
+    {
+        "cliente": "Cliente_796",
+        "idade": 64,
+        "veiculo": 71195,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 3383.9
+    },
+    {
+        "cliente": "Cliente_797",
+        "idade": 33,
+        "veiculo": 201002,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 5015.04
+    },
+    {
+        "cliente": "Cliente_798",
+        "idade": 70,
+        "veiculo": 184053,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 6231.06
+    },
+    {
+        "cliente": "Cliente_799",
+        "idade": 22,
+        "veiculo": 89298,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 2615.96
+    },
+    {
+        "cliente": "Cliente_800",
+        "idade": 52,
+        "veiculo": 226376,
+        "sinistros": 1,
+        "tempo_habilitacao": 19,
+        "premio": 6307.52
+    },
+    {
+        "cliente": "Cliente_801",
+        "idade": 29,
+        "veiculo": 59499,
+        "sinistros": 0,
+        "tempo_habilitacao": 8,
+        "premio": 2124.98
+    },
+    {
+        "cliente": "Cliente_802",
+        "idade": 42,
+        "veiculo": 189631,
+        "sinistros": 3,
+        "tempo_habilitacao": 8,
+        "premio": 6422.62
+    },
+    {
+        "cliente": "Cliente_803",
+        "idade": 69,
+        "veiculo": 265198,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 7338.96
+    },
+    {
+        "cliente": "Cliente_804",
+        "idade": 76,
+        "veiculo": 262997,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 7899.94
+    },
+    {
+        "cliente": "Cliente_805",
+        "idade": 38,
+        "veiculo": 116347,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 3896.94
+    },
+    {
+        "cliente": "Cliente_806",
+        "idade": 53,
+        "veiculo": 225735,
+        "sinistros": 2,
+        "tempo_habilitacao": 26,
+        "premio": 6809.7
+    },
+    {
+        "cliente": "Cliente_807",
+        "idade": 70,
+        "veiculo": 42431,
+        "sinistros": 0,
+        "tempo_habilitacao": 23,
+        "premio": 2398.62
+    },
+    {
+        "cliente": "Cliente_808",
+        "idade": 40,
+        "veiculo": 214555,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 5891.1
+    },
+    {
+        "cliente": "Cliente_809",
+        "idade": 33,
+        "veiculo": 142720,
+        "sinistros": 1,
+        "tempo_habilitacao": 13,
+        "premio": 4349.4
+    },
+    {
+        "cliente": "Cliente_810",
+        "idade": 74,
+        "veiculo": 69153,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 3493.06
+    },
+    {
+        "cliente": "Cliente_811",
+        "idade": 56,
+        "veiculo": 288512,
+        "sinistros": 2,
+        "tempo_habilitacao": 9,
+        "premio": 8110.24
+    },
+    {
+        "cliente": "Cliente_812",
+        "idade": 62,
+        "veiculo": 196076,
+        "sinistros": 1,
+        "tempo_habilitacao": 20,
+        "premio": 5851.52
+    },
+    {
+        "cliente": "Cliente_813",
+        "idade": 70,
+        "veiculo": 239724,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 6344.48
+    },
+    {
+        "cliente": "Cliente_814",
+        "idade": 59,
+        "veiculo": 76985,
+        "sinistros": 1,
+        "tempo_habilitacao": 48,
+        "premio": 3424.7
+    },
+    {
+        "cliente": "Cliente_815",
+        "idade": 75,
+        "veiculo": 128737,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 4699.74
+    },
+    {
+        "cliente": "Cliente_816",
+        "idade": 56,
+        "veiculo": 232133,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 6982.66
+    },
+    {
+        "cliente": "Cliente_817",
+        "idade": 31,
+        "veiculo": 174470,
+        "sinistros": 0,
+        "tempo_habilitacao": 15,
+        "premio": 4454.4
+    },
+    {
+        "cliente": "Cliente_818",
+        "idade": 48,
+        "veiculo": 249465,
+        "sinistros": 3,
+        "tempo_habilitacao": 31,
+        "premio": 7709.3
+    },
+    {
+        "cliente": "Cliente_819",
+        "idade": 75,
+        "veiculo": 70861,
+        "sinistros": 2,
+        "tempo_habilitacao": 14,
+        "premio": 4042.22
+    },
+    {
+        "cliente": "Cliente_820",
+        "idade": 22,
+        "veiculo": 232977,
+        "sinistros": 2,
+        "tempo_habilitacao": 11,
+        "premio": 6489.54
+    },
+    {
+        "cliente": "Cliente_821",
+        "idade": 52,
+        "veiculo": 147118,
+        "sinistros": 3,
+        "tempo_habilitacao": 26,
+        "premio": 5722.36
+    },
+    {
+        "cliente": "Cliente_822",
+        "idade": 40,
+        "veiculo": 216713,
+        "sinistros": 2,
+        "tempo_habilitacao": 42,
+        "premio": 6434.26
+    },
+    {
+        "cliente": "Cliente_823",
+        "idade": 46,
+        "veiculo": 29078,
+        "sinistros": 0,
+        "tempo_habilitacao": 27,
+        "premio": 1771.56
+    },
+    {
+        "cliente": "Cliente_824",
+        "idade": 60,
+        "veiculo": 71047,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 2820.94
+    },
+    {
+        "cliente": "Cliente_825",
+        "idade": 28,
+        "veiculo": 255458,
+        "sinistros": 2,
+        "tempo_habilitacao": 38,
+        "premio": 7029.16
+    },
+    {
+        "cliente": "Cliente_826",
+        "idade": 35,
+        "veiculo": 235048,
+        "sinistros": 1,
+        "tempo_habilitacao": 34,
+        "premio": 6225.96
+    },
+    {
+        "cliente": "Cliente_827",
+        "idade": 64,
+        "veiculo": 256293,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 7085.86
+    },
+    {
+        "cliente": "Cliente_828",
+        "idade": 29,
+        "veiculo": 137832,
+        "sinistros": 2,
+        "tempo_habilitacao": 19,
+        "premio": 4691.64
+    },
+    {
+        "cliente": "Cliente_829",
+        "idade": 26,
+        "veiculo": 145150,
+        "sinistros": 2,
+        "tempo_habilitacao": 6,
+        "premio": 4793.0
+    },
+    {
+        "cliente": "Cliente_830",
+        "idade": 27,
+        "veiculo": 177087,
+        "sinistros": 0,
+        "tempo_habilitacao": 46,
+        "premio": 4446.74
+    },
+    {
+        "cliente": "Cliente_831",
+        "idade": 75,
+        "veiculo": 53320,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 3191.4
+    },
+    {
+        "cliente": "Cliente_832",
+        "idade": 61,
+        "veiculo": 110827,
+        "sinistros": 0,
+        "tempo_habilitacao": 49,
+        "premio": 3631.54
+    },
+    {
+        "cliente": "Cliente_833",
+        "idade": 34,
+        "veiculo": 279931,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 7108.62
+    },
+    {
+        "cliente": "Cliente_834",
+        "idade": 78,
+        "veiculo": 44826,
+        "sinistros": 3,
+        "tempo_habilitacao": 28,
+        "premio": 4066.52
+    },
+    {
+        "cliente": "Cliente_835",
+        "idade": 55,
+        "veiculo": 120734,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 3739.68
+    },
+    {
+        "cliente": "Cliente_836",
+        "idade": 24,
+        "veiculo": 177702,
+        "sinistros": 2,
+        "tempo_habilitacao": 35,
+        "premio": 5414.04
+    },
+    {
+        "cliente": "Cliente_837",
+        "idade": 63,
+        "veiculo": 249834,
+        "sinistros": 3,
+        "tempo_habilitacao": 40,
+        "premio": 7941.68
+    },
+    {
+        "cliente": "Cliente_838",
+        "idade": 30,
+        "veiculo": 197235,
+        "sinistros": 3,
+        "tempo_habilitacao": 8,
+        "premio": 6394.7
+    },
+    {
+        "cliente": "Cliente_839",
+        "idade": 57,
+        "veiculo": 118511,
+        "sinistros": 2,
+        "tempo_habilitacao": 47,
+        "premio": 4725.22
+    },
+    {
+        "cliente": "Cliente_840",
+        "idade": 59,
+        "veiculo": 293797,
+        "sinistros": 3,
+        "tempo_habilitacao": 7,
+        "premio": 8760.94
+    },
+    {
+        "cliente": "Cliente_841",
+        "idade": 26,
+        "veiculo": 179033,
+        "sinistros": 0,
+        "tempo_habilitacao": 11,
+        "premio": 4470.66
+    },
+    {
+        "cliente": "Cliente_842",
+        "idade": 67,
+        "veiculo": 101941,
+        "sinistros": 4,
+        "tempo_habilitacao": 39,
+        "premio": 5543.82
+    },
+    {
+        "cliente": "Cliente_843",
+        "idade": 44,
+        "veiculo": 225209,
+        "sinistros": 3,
+        "tempo_habilitacao": 4,
+        "premio": 7164.18
+    },
+    {
+        "cliente": "Cliente_844",
+        "idade": 75,
+        "veiculo": 118818,
+        "sinistros": 0,
+        "tempo_habilitacao": 25,
+        "premio": 4001.36
+    },
+    {
+        "cliente": "Cliente_845",
+        "idade": 19,
+        "veiculo": 172360,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 5232.2
+    },
+    {
+        "cliente": "Cliente_846",
+        "idade": 22,
+        "veiculo": 273627,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 6302.54
+    },
+    {
+        "cliente": "Cliente_847",
+        "idade": 46,
+        "veiculo": 115081,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 3991.62
+    },
+    {
+        "cliente": "Cliente_848",
+        "idade": 54,
+        "veiculo": 56877,
+        "sinistros": 0,
+        "tempo_habilitacao": 46,
+        "premio": 2447.54
+    },
+    {
+        "cliente": "Cliente_849",
+        "idade": 55,
+        "veiculo": 231957,
+        "sinistros": 2,
+        "tempo_habilitacao": 12,
+        "premio": 6964.14
+    },
+    {
+        "cliente": "Cliente_850",
+        "idade": 36,
+        "veiculo": 92715,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 2894.3
+    },
+    {
+        "cliente": "Cliente_851",
+        "idade": 25,
+        "veiculo": 161398,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 4102.96
+    },
+    {
+        "cliente": "Cliente_852",
+        "idade": 65,
+        "veiculo": 130091,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 4576.82
+    },
+    {
+        "cliente": "Cliente_853",
+        "idade": 62,
+        "veiculo": 152632,
+        "sinistros": 3,
+        "tempo_habilitacao": 24,
+        "premio": 5982.64
+    },
+    {
+        "cliente": "Cliente_854",
+        "idade": 18,
+        "veiculo": 103186,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 3333.72
+    },
+    {
+        "cliente": "Cliente_855",
+        "idade": 39,
+        "veiculo": 182962,
+        "sinistros": 2,
+        "tempo_habilitacao": 13,
+        "premio": 5744.24
+    },
+    {
+        "cliente": "Cliente_856",
+        "idade": 69,
+        "veiculo": 171094,
+        "sinistros": 0,
+        "tempo_habilitacao": 25,
+        "premio": 4956.88
+    },
+    {
+        "cliente": "Cliente_857",
+        "idade": 34,
+        "veiculo": 90316,
+        "sinistros": 0,
+        "tempo_habilitacao": 4,
+        "premio": 2816.32
+    },
+    {
+        "cliente": "Cliente_858",
+        "idade": 24,
+        "veiculo": 48380,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 2327.6
+    },
+    {
+        "cliente": "Cliente_859",
+        "idade": 42,
+        "veiculo": 130198,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 4233.96
+    },
+    {
+        "cliente": "Cliente_860",
+        "idade": 62,
+        "veiculo": 284500,
+        "sinistros": 4,
+        "tempo_habilitacao": 49,
+        "premio": 9120.0
+    },
+    {
+        "cliente": "Cliente_861",
+        "idade": 21,
+        "veiculo": 90326,
+        "sinistros": 0,
+        "tempo_habilitacao": 7,
+        "premio": 2621.52
+    },
+    {
+        "cliente": "Cliente_862",
+        "idade": 53,
+        "veiculo": 134994,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 4494.88
+    },
+    {
+        "cliente": "Cliente_863",
+        "idade": 23,
+        "veiculo": 240971,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 6164.42
+    },
+    {
+        "cliente": "Cliente_864",
+        "idade": 77,
+        "veiculo": 298226,
+        "sinistros": 0,
+        "tempo_habilitacao": 28,
+        "premio": 7619.52
+    },
+    {
+        "cliente": "Cliente_865",
+        "idade": 48,
+        "veiculo": 282805,
+        "sinistros": 0,
+        "tempo_habilitacao": 41,
+        "premio": 6876.1
+    },
+    {
+        "cliente": "Cliente_866",
+        "idade": 36,
+        "veiculo": 188484,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 5309.68
+    },
+    {
+        "cliente": "Cliente_867",
+        "idade": 78,
+        "veiculo": 285064,
+        "sinistros": 1,
+        "tempo_habilitacao": 45,
+        "premio": 7871.28
+    },
+    {
+        "cliente": "Cliente_868",
+        "idade": 61,
+        "veiculo": 265378,
+        "sinistros": 1,
+        "tempo_habilitacao": 23,
+        "premio": 7222.56
+    },
+    {
+        "cliente": "Cliente_869",
+        "idade": 71,
+        "veiculo": 291090,
+        "sinistros": 2,
+        "tempo_habilitacao": 28,
+        "premio": 8386.8
+    },
+    {
+        "cliente": "Cliente_870",
+        "idade": 56,
+        "veiculo": 245314,
+        "sinistros": 4,
+        "tempo_habilitacao": 43,
+        "premio": 8246.28
+    },
+    {
+        "cliente": "Cliente_871",
+        "idade": 44,
+        "veiculo": 255612,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 6772.24
+    },
+    {
+        "cliente": "Cliente_872",
+        "idade": 27,
+        "veiculo": 298453,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 6874.06
+    },
+    {
+        "cliente": "Cliente_873",
+        "idade": 43,
+        "veiculo": 75230,
+        "sinistros": 2,
+        "tempo_habilitacao": 25,
+        "premio": 3649.6
+    },
+    {
+        "cliente": "Cliente_874",
+        "idade": 36,
+        "veiculo": 79321,
+        "sinistros": 3,
+        "tempo_habilitacao": 29,
+        "premio": 4126.42
+    },
+    {
+        "cliente": "Cliente_875",
+        "idade": 56,
+        "veiculo": 152028,
+        "sinistros": 0,
+        "tempo_habilitacao": 19,
+        "premio": 4380.56
+    },
+    {
+        "cliente": "Cliente_876",
+        "idade": 79,
+        "veiculo": 251447,
+        "sinistros": 1,
+        "tempo_habilitacao": 33,
+        "premio": 7213.94
+    },
+    {
+        "cliente": "Cliente_877",
+        "idade": 20,
+        "veiculo": 121757,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 3235.14
+    },
+    {
+        "cliente": "Cliente_878",
+        "idade": 62,
+        "veiculo": 286847,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 7666.94
+    },
+    {
+        "cliente": "Cliente_879",
+        "idade": 30,
+        "veiculo": 216200,
+        "sinistros": 1,
+        "tempo_habilitacao": 14,
+        "premio": 5774.0
+    },
+    {
+        "cliente": "Cliente_880",
+        "idade": 67,
+        "veiculo": 92099,
+        "sinistros": 1,
+        "tempo_habilitacao": 35,
+        "premio": 3846.98
+    },
+    {
+        "cliente": "Cliente_881",
+        "idade": 45,
+        "veiculo": 182932,
+        "sinistros": 0,
+        "tempo_habilitacao": 30,
+        "premio": 4833.64
+    },
+    {
+        "cliente": "Cliente_882",
+        "idade": 79,
+        "veiculo": 51585,
+        "sinistros": 3,
+        "tempo_habilitacao": 28,
+        "premio": 4216.7
+    },
+    {
+        "cliente": "Cliente_883",
+        "idade": 75,
+        "veiculo": 63585,
+        "sinistros": 2,
+        "tempo_habilitacao": 17,
+        "premio": 3896.7
+    },
+    {
+        "cliente": "Cliente_884",
+        "idade": 37,
+        "veiculo": 299922,
+        "sinistros": 3,
+        "tempo_habilitacao": 3,
+        "premio": 8553.44
+    },
+    {
+        "cliente": "Cliente_885",
+        "idade": 45,
+        "veiculo": 196313,
+        "sinistros": 3,
+        "tempo_habilitacao": 16,
+        "premio": 6601.26
+    },
+    {
+        "cliente": "Cliente_886",
+        "idade": 25,
+        "veiculo": 62229,
+        "sinistros": 1,
+        "tempo_habilitacao": 46,
+        "premio": 2619.58
+    },
+    {
+        "cliente": "Cliente_887",
+        "idade": 78,
+        "veiculo": 106652,
+        "sinistros": 3,
+        "tempo_habilitacao": 30,
+        "premio": 5303.04
+    },
+    {
+        "cliente": "Cliente_888",
+        "idade": 58,
+        "veiculo": 269474,
+        "sinistros": 1,
+        "tempo_habilitacao": 29,
+        "premio": 7259.48
+    },
+    {
+        "cliente": "Cliente_889",
+        "idade": 56,
+        "veiculo": 199436,
+        "sinistros": 5,
+        "tempo_habilitacao": 45,
+        "premio": 7828.72
+    },
+    {
+        "cliente": "Cliente_890",
+        "idade": 18,
+        "veiculo": 280116,
+        "sinistros": 0,
+        "tempo_habilitacao": 15,
+        "premio": 6372.32
+    },
+    {
+        "cliente": "Cliente_891",
+        "idade": 20,
+        "veiculo": 39975,
+        "sinistros": 2,
+        "tempo_habilitacao": 46,
+        "premio": 2599.5
+    },
+    {
+        "cliente": "Cliente_892",
+        "idade": 30,
+        "veiculo": 177795,
+        "sinistros": 2,
+        "tempo_habilitacao": 25,
+        "premio": 5505.9
+    },
+    {
+        "cliente": "Cliente_893",
+        "idade": 45,
+        "veiculo": 229373,
+        "sinistros": 2,
+        "tempo_habilitacao": 38,
+        "premio": 6762.46
+    },
+    {
+        "cliente": "Cliente_894",
+        "idade": 79,
+        "veiculo": 217133,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 6527.66
+    },
+    {
+        "cliente": "Cliente_895",
+        "idade": 74,
+        "veiculo": 200225,
+        "sinistros": 0,
+        "tempo_habilitacao": 47,
+        "premio": 5614.5
+    },
+    {
+        "cliente": "Cliente_896",
+        "idade": 77,
+        "veiculo": 84324,
+        "sinistros": 2,
+        "tempo_habilitacao": 38,
+        "premio": 4341.48
+    },
+    {
+        "cliente": "Cliente_897",
+        "idade": 66,
+        "veiculo": 196037,
+        "sinistros": 2,
+        "tempo_habilitacao": 23,
+        "premio": 6410.74
+    },
+    {
+        "cliente": "Cliente_898",
+        "idade": 42,
+        "veiculo": 155720,
+        "sinistros": 1,
+        "tempo_habilitacao": 25,
+        "premio": 4744.4
+    },
+    {
+        "cliente": "Cliente_899",
+        "idade": 73,
+        "veiculo": 186205,
+        "sinistros": 0,
+        "tempo_habilitacao": 42,
+        "premio": 5319.1
+    },
+    {
+        "cliente": "Cliente_900",
+        "idade": 50,
+        "veiculo": 116059,
+        "sinistros": 3,
+        "tempo_habilitacao": 7,
+        "premio": 5071.18
+    },
+    {
+        "cliente": "Cliente_901",
+        "idade": 55,
+        "veiculo": 118317,
+        "sinistros": 3,
+        "tempo_habilitacao": 22,
+        "premio": 5191.34
+    },
+    {
+        "cliente": "Cliente_902",
+        "idade": 70,
+        "veiculo": 221207,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 6474.14
+    },
+    {
+        "cliente": "Cliente_903",
+        "idade": 23,
+        "veiculo": 121459,
+        "sinistros": 1,
+        "tempo_habilitacao": 18,
+        "premio": 3774.18
+    },
+    {
+        "cliente": "Cliente_904",
+        "idade": 75,
+        "veiculo": 257697,
+        "sinistros": 3,
+        "tempo_habilitacao": 49,
+        "premio": 8278.94
+    },
+    {
+        "cliente": "Cliente_905",
+        "idade": 61,
+        "veiculo": 220422,
+        "sinistros": 0,
+        "tempo_habilitacao": 41,
+        "premio": 5823.44
+    },
+    {
+        "cliente": "Cliente_906",
+        "idade": 62,
+        "veiculo": 121520,
+        "sinistros": 0,
+        "tempo_habilitacao": 10,
+        "premio": 3860.4
+    },
+    {
+        "cliente": "Cliente_907",
+        "idade": 49,
+        "veiculo": 81272,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 3360.44
+    },
+    {
+        "cliente": "Cliente_908",
+        "idade": 62,
+        "veiculo": 243224,
+        "sinistros": 4,
+        "tempo_habilitacao": 7,
+        "premio": 8294.48
+    },
+    {
+        "cliente": "Cliente_909",
+        "idade": 78,
+        "veiculo": 164832,
+        "sinistros": 2,
+        "tempo_habilitacao": 48,
+        "premio": 5966.64
+    },
+    {
+        "cliente": "Cliente_910",
+        "idade": 64,
+        "veiculo": 172999,
+        "sinistros": 1,
+        "tempo_habilitacao": 38,
+        "premio": 5419.98
+    },
+    {
+        "cliente": "Cliente_911",
+        "idade": 38,
+        "veiculo": 81367,
+        "sinistros": 2,
+        "tempo_habilitacao": 27,
+        "premio": 3697.34
+    },
+    {
+        "cliente": "Cliente_912",
+        "idade": 33,
+        "veiculo": 249027,
+        "sinistros": 3,
+        "tempo_habilitacao": 33,
+        "premio": 7475.54
+    },
+    {
+        "cliente": "Cliente_913",
+        "idade": 71,
+        "veiculo": 252750,
+        "sinistros": 1,
+        "tempo_habilitacao": 1,
+        "premio": 7120.0
+    },
+    {
+        "cliente": "Cliente_914",
+        "idade": 38,
+        "veiculo": 255806,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 6686.12
+    },
+    {
+        "cliente": "Cliente_915",
+        "idade": 28,
+        "veiculo": 203305,
+        "sinistros": 4,
+        "tempo_habilitacao": 34,
+        "premio": 6986.1
+    },
+    {
+        "cliente": "Cliente_916",
+        "idade": 77,
+        "veiculo": 64738,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 3449.76
+    },
+    {
+        "cliente": "Cliente_917",
+        "idade": 54,
+        "veiculo": 53397,
+        "sinistros": 0,
+        "tempo_habilitacao": 17,
+        "premio": 2377.94
+    },
+    {
+        "cliente": "Cliente_918",
+        "idade": 53,
+        "veiculo": 222332,
+        "sinistros": 0,
+        "tempo_habilitacao": 4,
+        "premio": 5741.64
+    },
+    {
+        "cliente": "Cliente_919",
+        "idade": 52,
+        "veiculo": 131453,
+        "sinistros": 1,
+        "tempo_habilitacao": 43,
+        "premio": 4409.06
+    },
+    {
+        "cliente": "Cliente_920",
+        "idade": 36,
+        "veiculo": 39816,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 1836.32
+    },
+    {
+        "cliente": "Cliente_921",
+        "idade": 37,
+        "veiculo": 265011,
+        "sinistros": 0,
+        "tempo_habilitacao": 4,
+        "premio": 6355.22
+    },
+    {
+        "cliente": "Cliente_922",
+        "idade": 74,
+        "veiculo": 233567,
+        "sinistros": 0,
+        "tempo_habilitacao": 1,
+        "premio": 6281.34
+    },
+    {
+        "cliente": "Cliente_923",
+        "idade": 35,
+        "veiculo": 91635,
+        "sinistros": 4,
+        "tempo_habilitacao": 7,
+        "premio": 4857.7
+    },
+    {
+        "cliente": "Cliente_924",
+        "idade": 64,
+        "veiculo": 236184,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 6683.68
+    },
+    {
+        "cliente": "Cliente_925",
+        "idade": 58,
+        "veiculo": 202958,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 5429.16
+    },
+    {
+        "cliente": "Cliente_926",
+        "idade": 66,
+        "veiculo": 297707,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 7444.14
+    },
+    {
+        "cliente": "Cliente_927",
+        "idade": 31,
+        "veiculo": 112324,
+        "sinistros": 0,
+        "tempo_habilitacao": 8,
+        "premio": 3211.48
+    },
+    {
+        "cliente": "Cliente_928",
+        "idade": 32,
+        "veiculo": 243536,
+        "sinistros": 0,
+        "tempo_habilitacao": 24,
+        "premio": 5850.72
+    },
+    {
+        "cliente": "Cliente_929",
+        "idade": 48,
+        "veiculo": 252944,
+        "sinistros": 1,
+        "tempo_habilitacao": 19,
+        "premio": 6778.88
+    },
+    {
+        "cliente": "Cliente_930",
+        "idade": 18,
+        "veiculo": 291991,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 6609.82
+    },
+    {
+        "cliente": "Cliente_931",
+        "idade": 70,
+        "veiculo": 46155,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 2473.1
+    },
+    {
+        "cliente": "Cliente_932",
+        "idade": 71,
+        "veiculo": 136891,
+        "sinistros": 1,
+        "tempo_habilitacao": 27,
+        "premio": 4802.82
+    },
+    {
+        "cliente": "Cliente_933",
+        "idade": 71,
+        "veiculo": 169381,
+        "sinistros": 1,
+        "tempo_habilitacao": 32,
+        "premio": 5452.62
+    },
+    {
+        "cliente": "Cliente_934",
+        "idade": 20,
+        "veiculo": 151691,
+        "sinistros": 0,
+        "tempo_habilitacao": 14,
+        "premio": 3833.82
+    },
+    {
+        "cliente": "Cliente_935",
+        "idade": 33,
+        "veiculo": 54707,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 2089.14
+    },
+    {
+        "cliente": "Cliente_936",
+        "idade": 40,
+        "veiculo": 217576,
+        "sinistros": 1,
+        "tempo_habilitacao": 28,
+        "premio": 5951.52
+    },
+    {
+        "cliente": "Cliente_937",
+        "idade": 74,
+        "veiculo": 198686,
+        "sinistros": 2,
+        "tempo_habilitacao": 29,
+        "premio": 6583.72
+    },
+    {
+        "cliente": "Cliente_938",
+        "idade": 28,
+        "veiculo": 242500,
+        "sinistros": 1,
+        "tempo_habilitacao": 16,
+        "premio": 6270.0
+    },
+    {
+        "cliente": "Cliente_939",
+        "idade": 29,
+        "veiculo": 282425,
+        "sinistros": 0,
+        "tempo_habilitacao": 35,
+        "premio": 6583.5
+    },
+    {
+        "cliente": "Cliente_940",
+        "idade": 27,
+        "veiculo": 178492,
+        "sinistros": 1,
+        "tempo_habilitacao": 47,
+        "premio": 4974.84
+    },
+    {
+        "cliente": "Cliente_941",
+        "idade": 49,
+        "veiculo": 190102,
+        "sinistros": 1,
+        "tempo_habilitacao": 31,
+        "premio": 5537.04
+    },
+    {
+        "cliente": "Cliente_942",
+        "idade": 33,
+        "veiculo": 237285,
+        "sinistros": 1,
+        "tempo_habilitacao": 4,
+        "premio": 6240.7
+    },
+    {
+        "cliente": "Cliente_943",
+        "idade": 25,
+        "veiculo": 179476,
+        "sinistros": 1,
+        "tempo_habilitacao": 37,
+        "premio": 4964.52
+    },
+    {
+        "cliente": "Cliente_944",
+        "idade": 55,
+        "veiculo": 254554,
+        "sinistros": 1,
+        "tempo_habilitacao": 17,
+        "premio": 6916.08
+    },
+    {
+        "cliente": "Cliente_945",
+        "idade": 29,
+        "veiculo": 180928,
+        "sinistros": 2,
+        "tempo_habilitacao": 39,
+        "premio": 5553.56
+    },
+    {
+        "cliente": "Cliente_946",
+        "idade": 41,
+        "veiculo": 160272,
+        "sinistros": 2,
+        "tempo_habilitacao": 48,
+        "premio": 5320.44
+    },
+    {
+        "cliente": "Cliente_947",
+        "idade": 45,
+        "veiculo": 139273,
+        "sinistros": 4,
+        "tempo_habilitacao": 46,
+        "premio": 5960.46
+    },
+    {
+        "cliente": "Cliente_948",
+        "idade": 70,
+        "veiculo": 192307,
+        "sinistros": 0,
+        "tempo_habilitacao": 26,
+        "premio": 5396.14
+    },
+    {
+        "cliente": "Cliente_949",
+        "idade": 25,
+        "veiculo": 268500,
+        "sinistros": 2,
+        "tempo_habilitacao": 48,
+        "premio": 7245.0
+    },
+    {
+        "cliente": "Cliente_950",
+        "idade": 75,
+        "veiculo": 186129,
+        "sinistros": 2,
+        "tempo_habilitacao": 39,
+        "premio": 6347.58
+    },
+    {
+        "cliente": "Cliente_951",
+        "idade": 45,
+        "veiculo": 152311,
+        "sinistros": 2,
+        "tempo_habilitacao": 41,
+        "premio": 5221.22
+    },
+    {
+        "cliente": "Cliente_952",
+        "idade": 53,
+        "veiculo": 254746,
+        "sinistros": 2,
+        "tempo_habilitacao": 4,
+        "premio": 7389.92
+    },
+    {
+        "cliente": "Cliente_953",
+        "idade": 43,
+        "veiculo": 265546,
+        "sinistros": 0,
+        "tempo_habilitacao": 30,
+        "premio": 6455.92
+    },
+    {
+        "cliente": "Cliente_954",
+        "idade": 25,
+        "veiculo": 216733,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 5709.66
+    },
+    {
+        "cliente": "Cliente_955",
+        "idade": 75,
+        "veiculo": 146945,
+        "sinistros": 2,
+        "tempo_habilitacao": 22,
+        "premio": 5563.9
+    },
+    {
+        "cliente": "Cliente_956",
+        "idade": 77,
+        "veiculo": 65272,
+        "sinistros": 1,
+        "tempo_habilitacao": 11,
+        "premio": 3460.44
+    },
+    {
+        "cliente": "Cliente_957",
+        "idade": 67,
+        "veiculo": 166470,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 5334.4
+    },
+    {
+        "cliente": "Cliente_958",
+        "idade": 45,
+        "veiculo": 140030,
+        "sinistros": 1,
+        "tempo_habilitacao": 44,
+        "premio": 4475.6
+    },
+    {
+        "cliente": "Cliente_959",
+        "idade": 45,
+        "veiculo": 26570,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 2206.4
+    },
+    {
+        "cliente": "Cliente_960",
+        "idade": 54,
+        "veiculo": 29110,
+        "sinistros": 0,
+        "tempo_habilitacao": 30,
+        "premio": 1892.2
+    },
+    {
+        "cliente": "Cliente_961",
+        "idade": 58,
+        "veiculo": 99141,
+        "sinistros": 0,
+        "tempo_habilitacao": 36,
+        "premio": 3352.82
+    },
+    {
+        "cliente": "Cliente_962",
+        "idade": 53,
+        "veiculo": 32115,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 1937.3
+    },
+    {
+        "cliente": "Cliente_963",
+        "idade": 44,
+        "veiculo": 59062,
+        "sinistros": 1,
+        "tempo_habilitacao": 26,
+        "premio": 2841.24
+    },
+    {
+        "cliente": "Cliente_964",
+        "idade": 71,
+        "veiculo": 124061,
+        "sinistros": 3,
+        "tempo_habilitacao": 7,
+        "premio": 5546.22
+    },
+    {
+        "cliente": "Cliente_965",
+        "idade": 34,
+        "veiculo": 21969,
+        "sinistros": 1,
+        "tempo_habilitacao": 1,
+        "premio": 1949.38
+    },
+    {
+        "cliente": "Cliente_966",
+        "idade": 26,
+        "veiculo": 141863,
+        "sinistros": 1,
+        "tempo_habilitacao": 26,
+        "premio": 4227.26
+    },
+    {
+        "cliente": "Cliente_967",
+        "idade": 50,
+        "veiculo": 292369,
+        "sinistros": 3,
+        "tempo_habilitacao": 23,
+        "premio": 8597.38
+    },
+    {
+        "cliente": "Cliente_968",
+        "idade": 70,
+        "veiculo": 143008,
+        "sinistros": 1,
+        "tempo_habilitacao": 26,
+        "premio": 4910.16
+    },
+    {
+        "cliente": "Cliente_969",
+        "idade": 37,
+        "veiculo": 174268,
+        "sinistros": 0,
+        "tempo_habilitacao": 45,
+        "premio": 4540.36
+    },
+    {
+        "cliente": "Cliente_970",
+        "idade": 30,
+        "veiculo": 125823,
+        "sinistros": 1,
+        "tempo_habilitacao": 6,
+        "premio": 3966.46
+    },
+    {
+        "cliente": "Cliente_971",
+        "idade": 45,
+        "veiculo": 295813,
+        "sinistros": 0,
+        "tempo_habilitacao": 6,
+        "premio": 7091.26
+    },
+    {
+        "cliente": "Cliente_972",
+        "idade": 65,
+        "veiculo": 130677,
+        "sinistros": 0,
+        "tempo_habilitacao": 44,
+        "premio": 4088.54
+    },
+    {
+        "cliente": "Cliente_973",
+        "idade": 46,
+        "veiculo": 266958,
+        "sinistros": 4,
+        "tempo_habilitacao": 8,
+        "premio": 8529.16
+    },
+    {
+        "cliente": "Cliente_974",
+        "idade": 30,
+        "veiculo": 68320,
+        "sinistros": 1,
+        "tempo_habilitacao": 24,
+        "premio": 2816.4
+    },
+    {
+        "cliente": "Cliente_975",
+        "idade": 63,
+        "veiculo": 166649,
+        "sinistros": 0,
+        "tempo_habilitacao": 22,
+        "premio": 4777.98
+    },
+    {
+        "cliente": "Cliente_976",
+        "idade": 52,
+        "veiculo": 145354,
+        "sinistros": 2,
+        "tempo_habilitacao": 19,
+        "premio": 5187.08
+    },
+    {
+        "cliente": "Cliente_977",
+        "idade": 78,
+        "veiculo": 108009,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 3830.18
+    },
+    {
+        "cliente": "Cliente_978",
+        "idade": 23,
+        "veiculo": 277437,
+        "sinistros": 0,
+        "tempo_habilitacao": 18,
+        "premio": 6393.74
+    },
+    {
+        "cliente": "Cliente_979",
+        "idade": 35,
+        "veiculo": 48625,
+        "sinistros": 0,
+        "tempo_habilitacao": 31,
+        "premio": 1997.5
+    },
+    {
+        "cliente": "Cliente_980",
+        "idade": 68,
+        "veiculo": 232112,
+        "sinistros": 2,
+        "tempo_habilitacao": 37,
+        "premio": 7162.24
+    },
+    {
+        "cliente": "Cliente_981",
+        "idade": 22,
+        "veiculo": 56487,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 2459.74
+    },
+    {
+        "cliente": "Cliente_982",
+        "idade": 64,
+        "veiculo": 248071,
+        "sinistros": 1,
+        "tempo_habilitacao": 42,
+        "premio": 6921.42
+    },
+    {
+        "cliente": "Cliente_983",
+        "idade": 42,
+        "veiculo": 193895,
+        "sinistros": 3,
+        "tempo_habilitacao": 33,
+        "premio": 6507.9
+    },
+    {
+        "cliente": "Cliente_984",
+        "idade": 19,
+        "veiculo": 121376,
+        "sinistros": 1,
+        "tempo_habilitacao": 10,
+        "premio": 3712.52
+    },
+    {
+        "cliente": "Cliente_985",
+        "idade": 27,
+        "veiculo": 263341,
+        "sinistros": 0,
+        "tempo_habilitacao": 37,
+        "premio": 6171.82
+    },
+    {
+        "cliente": "Cliente_986",
+        "idade": 73,
+        "veiculo": 178056,
+        "sinistros": 0,
+        "tempo_habilitacao": 12,
+        "premio": 5156.12
+    },
+    {
+        "cliente": "Cliente_987",
+        "idade": 47,
+        "veiculo": 130169,
+        "sinistros": 1,
+        "tempo_habilitacao": 30,
+        "premio": 4308.38
+    },
+    {
+        "cliente": "Cliente_988",
+        "idade": 67,
+        "veiculo": 290269,
+        "sinistros": 2,
+        "tempo_habilitacao": 27,
+        "premio": 8310.38
+    },
+    {
+        "cliente": "Cliente_989",
+        "idade": 76,
+        "veiculo": 56059,
+        "sinistros": 1,
+        "tempo_habilitacao": 39,
+        "premio": 3261.18
+    },
+    {
+        "cliente": "Cliente_990",
+        "idade": 62,
+        "veiculo": 123409,
+        "sinistros": 0,
+        "tempo_habilitacao": 9,
+        "premio": 3898.18
+    },
+    {
+        "cliente": "Cliente_991",
+        "idade": 22,
+        "veiculo": 25704,
+        "sinistros": 1,
+        "tempo_habilitacao": 21,
+        "premio": 1844.08
+    },
+    {
+        "cliente": "Cliente_992",
+        "idade": 72,
+        "veiculo": 224456,
+        "sinistros": 1,
+        "tempo_habilitacao": 12,
+        "premio": 6569.12
+    },
+    {
+        "cliente": "Cliente_993",
+        "idade": 73,
+        "veiculo": 238200,
+        "sinistros": 0,
+        "tempo_habilitacao": 29,
+        "premio": 6359.0
+    },
+    {
+        "cliente": "Cliente_994",
+        "idade": 50,
+        "veiculo": 131279,
+        "sinistros": 1,
+        "tempo_habilitacao": 33,
+        "premio": 4375.58
+    },
+    {
+        "cliente": "Cliente_995",
+        "idade": 71,
+        "veiculo": 178280,
+        "sinistros": 0,
+        "tempo_habilitacao": 43,
+        "premio": 5130.6
+    },
+    {
+        "cliente": "Cliente_996",
+        "idade": 18,
+        "veiculo": 138516,
+        "sinistros": 1,
+        "tempo_habilitacao": 15,
+        "premio": 4040.32
+    },
+    {
+        "cliente": "Cliente_997",
+        "idade": 35,
+        "veiculo": 217096,
+        "sinistros": 1,
+        "tempo_habilitacao": 2,
+        "premio": 5866.92
+    },
+    {
+        "cliente": "Cliente_998",
+        "idade": 49,
+        "veiculo": 252549,
+        "sinistros": 0,
+        "tempo_habilitacao": 39,
+        "premio": 6285.98
+    },
+    {
+        "cliente": "Cliente_999",
+        "idade": 64,
+        "veiculo": 49165,
+        "sinistros": 2,
+        "tempo_habilitacao": 44,
+        "premio": 3443.3
+    },
+    {
+        "cliente": "Cliente_1000",
+        "idade": 66,
+        "veiculo": 87203,
+        "sinistros": 1,
+        "tempo_habilitacao": 18,
+        "premio": 3734.06
+    }
+]
